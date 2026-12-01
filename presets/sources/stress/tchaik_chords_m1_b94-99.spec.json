@@ -1,0 +1,129 @@
+{
+"name": "tchaik_chords_m1_b94-99",
+"key": "stress_tchaik_chords_m1_b94-99_{h}_{lab}_v001",
+"title": "Stress Tchaikovsky String Quartet No. 1, mvt 1, cello bars 94-99: two- and three-note chords (72 % of the notes) ({h}, {sc} cello)",
+"piece": "Tchaikovsky String Quartet No. 1, mvt 1, cello bars 94-99: two- and three-note chords (72 % of the notes)",
+"source": "OpenScore String Quartets (CC0): sq11738245_tchaikovsky1.mxl, mvt 1, bars 94-99; tempo as the score reads (no tempo mark: 120 bpm quarter)",
+"notes": [
+{
+"b0": 0.0,
+"midi": 56,
+"vel": 76,
+"artic": "sustain",
+"src": "inferred",
+"slur": null,
+"slur_pos": null,
+"marks": [],
+"dyn": "\u00a0sempre",
+"measure": "94",
+"orig": 1,
+"t0": 0.8,
+"t1": 3.05
+},
+{
+"b0": 4.0,
+"midi": 50,
+"vel": 76,
+"artic": "legato",
+"src": "inferred",
+"slur": 1630,
+"slur_pos": "first",
+"marks": [],
+"dyn": "\u00a0sempre",
+"measure": "95",
+"orig": 5,
+"t0": 2.8,
+"t1": 3.55
+},
+{
+"b0": 4.5,
+"midi": 56,
+"vel": 76,
+"artic": "sustain",
+"src": "inferred",
+"slur": null,
+"slur_pos": null,
+"marks": [],
+"dyn": "\u00a0sempre",
+"measure": "95",
+"orig": 7,
+"t0": 3.05,
+"t1": 5.3
+},
+{
+"b0": 8.5,
+"midi": 51,
+"vel": 76,
+"artic": "legato",
+"src": "inferred",
+"slur": 1631,
+"slur_pos": "first",
+"marks": [],
+"dyn": "\u00a0sempre",
+"measure": "96",
+"orig": 11,
+"t0": 5.05,
+"t1": 5.8
+},
+{
+"b0": 9.0,
+"midi": 55,
+"vel": 76,
+"artic": "sustain",
+"src": "inferred",
+"slur": null,
+"slur_pos": null,
+"marks": [],
+"dyn": "\u00a0sempre",
+"measure": "96",
+"orig": 13,
+"t0": 5.3,
+"t1": 7.55
+},
+{
+"b0": 13.5,
+"midi": 58,
+"vel": 76,
+"artic": "legato",
+"src": "inferred",
+"slur": 1530,
+"slur_pos": "mid",
+"marks": [],
+"dyn": "\u00a0sempre",
+"measure": "97",
+"orig": 20,
+"t0": 7.55,
+"t1": 8.05
+},
+{
+"b0": 14.5,
+"midi": 57,
+"vel": 92,
+"artic": "legato",
+"src": "inferred",
+"slur": 1532,
+"slur_pos": "first",
+"marks": [],
+"dyn": "f",
+"measure": "98",
+"orig": 36,
+"t0": 8.05,
+"t1": 8.8
+}
+],
+"lead": 0.8,
+"tail": 1.0,
+"vibrato": true,
+"regimes": [
+"double stops"
+],
+"licence": "CC0 (OpenScore)",
+"planner": "bow",
+"bars": [
+{
+"label": "tchaik_chords_m1_b94-99",
+"t0": 0.8,
+"t1": 8.8
+}
+]
+}

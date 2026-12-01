@@ -1,0 +1,175 @@
+{
+"name": "d_major_scale",
+"key": "play_{h}_{lab}_v002",
+"title": "Playing v002: D major scale, {h} ({sc} cello)",
+"piece": "D major scale D3-D4-D3, 15 quarter notes at 60 bpm, one note per bow, detache, first position",
+"notes": [
+{
+"t0": 0.8,
+"t1": 1.8,
+"b0": 0.0,
+"midi": 50,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 1.8,
+"t1": 2.8,
+"b0": 1.0,
+"midi": 52,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 2.8,
+"t1": 3.8,
+"b0": 2.0,
+"midi": 54,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 3.8,
+"t1": 4.8,
+"b0": 3.0,
+"midi": 55,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 4.8,
+"t1": 5.8,
+"b0": 4.0,
+"midi": 57,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 5.8,
+"t1": 6.8,
+"b0": 5.0,
+"midi": 59,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 6.8,
+"t1": 7.8,
+"b0": 6.0,
+"midi": 61,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 7.8,
+"t1": 8.8,
+"b0": 7.0,
+"midi": 62,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 8.8,
+"t1": 9.8,
+"b0": 8.0,
+"midi": 61,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 9.8,
+"t1": 10.8,
+"b0": 9.0,
+"midi": 59,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 10.8,
+"t1": 11.8,
+"b0": 10.0,
+"midi": 57,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 11.8,
+"t1": 12.8,
+"b0": 11.0,
+"midi": 55,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 12.8,
+"t1": 13.8,
+"b0": 12.0,
+"midi": 54,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 13.8,
+"t1": 14.8,
+"b0": 13.0,
+"midi": 52,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 14.8,
+"t1": 15.8,
+"b0": 14.0,
+"midi": 50,
+"vel": 90,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+}
+],
+"lead": 0.8,
+"tail": 0.8
+}

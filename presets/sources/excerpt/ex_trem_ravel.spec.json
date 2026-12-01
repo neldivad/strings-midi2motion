@@ -1,0 +1,296 @@
+{
+"name": "trem_ravel",
+"key": "ex_trem_ravel_{h}_{lab}_v001",
+"title": "Excerpt measured tremolo: Ravel String Quartet in F, mvt 1, cello bars 43-44 ({h}, {sc} cello)",
+"piece": "Excerpt: Ravel String Quartet in F, mvt 1, cello bars 43-44",
+"source": "OpenScore String Quartets (CC0): sq8482283_ravel.mxl, mvt 1, bars 43-44, 120 bpm assumed (the score carries no tempo); measured_tremolo marks read from the MusicXML (R-617 source 2)",
+"notes": [
+{
+"t0": 0.8,
+"t1": 1.8,
+"b0": 0.0,
+"midi": 52,
+"vel": 76,
+"artic": "legato",
+"src": "xml",
+"slur": 21,
+"slur_pos": "first",
+"marks": [],
+"dyn": "mf",
+"measure": "43"
+},
+{
+"t0": 1.8,
+"t1": 2.8,
+"b0": 2.0,
+"midi": 51,
+"vel": 76,
+"artic": "legato",
+"src": "xml",
+"slur": 21,
+"slur_pos": "last",
+"marks": [],
+"dyn": "mf",
+"measure": "43"
+},
+{
+"t0": 2.8,
+"t1": 2.913,
+"b0": 4.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "first",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 2.925,
+"t1": 3.038,
+"b0": 4.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "first",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.05,
+"t1": 3.163,
+"b0": 4.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "first",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.175,
+"t1": 3.288,
+"b0": 4.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "first",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.3,
+"t1": 3.413,
+"b0": 5.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.425,
+"t1": 3.538,
+"b0": 5.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.55,
+"t1": 3.663,
+"b0": 5.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.675,
+"t1": 3.788,
+"b0": 5.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.8,
+"t1": 3.913,
+"b0": 6.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 3.925,
+"t1": 4.038,
+"b0": 6.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 4.05,
+"t1": 4.163,
+"b0": 6.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 4.175,
+"t1": 4.288,
+"b0": 6.0,
+"midi": 45,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 4.3,
+"t1": 4.413,
+"b0": 7.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 4.425,
+"t1": 4.538,
+"b0": 7.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 4.55,
+"t1": 4.663,
+"b0": 7.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+},
+{
+"t0": 4.675,
+"t1": 4.788,
+"b0": 7.0,
+"midi": 46,
+"vel": 70,
+"artic": "tremolo_measured",
+"src": "xml",
+"slur": 900,
+"slur_pos": "mid",
+"marks": [
+"measured_tremolo"
+],
+"dyn": "p",
+"measure": "44"
+}
+],
+"lead": 0.8,
+"tail": 1.0,
+"vibrato": false
+}

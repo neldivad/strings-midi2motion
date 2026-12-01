@@ -1,0 +1,990 @@
+{
+"name": "show_bow",
+"key": "show_bow_{h}_{lab}_v001",
+"title": "Bow showcase v001 (R-644): detache natural path, swerve accent, sforzando, fortepiano, spiccato, sautille, ricochet, col legno battuto, col legno tratto, sul tasto, sul ponticello, contact drift soft to loud, full bow natural path, tremolo, measured tremolo ({h}, {sc} cello)",
+"piece": "Synthetic phrase, one bow technique per bar: 1 detache natural path, 2 swerve accent, 3 sforzando, 4 fortepiano, 5 spiccato, 6 sautille, 7 ricochet, 8 col legno battuto, 9 col legno tratto, 10 sul tasto, 11 sul ponticello, 12 contact drift soft to loud, 13 full bow natural path, 14 tremolo, 15 measured tremolo; first position, D and A strings",
+"notes": [
+{
+"t0": 0.8,
+"t1": 1.56,
+"b0": 0.0,
+"midi": 52,
+"vel": 84,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 1.6,
+"t1": 2.36,
+"b0": 1.0,
+"midi": 59,
+"vel": 84,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 2.4,
+"t1": 3.16,
+"b0": 2.0,
+"midi": 54,
+"vel": 84,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 3.2,
+"t1": 3.96,
+"b0": 3.0,
+"midi": 57,
+"vel": 84,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 5.0,
+"t1": 5.5,
+"b0": 4.0,
+"midi": 52,
+"vel": 126,
+"artic": "accent_swerve",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 6.0,
+"t1": 6.5,
+"b0": 5.0,
+"midi": 54,
+"vel": 100,
+"artic": "accent_swerve",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 7.0,
+"t1": 7.5,
+"b0": 6.0,
+"midi": 53,
+"vel": 126,
+"artic": "accent_swerve",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 8.0,
+"t1": 8.5,
+"b0": 7.0,
+"midi": 54,
+"vel": 84,
+"artic": "accent_swerve",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 10.0,
+"t1": 10.9,
+"b0": 8.0,
+"midi": 52,
+"vel": 122,
+"artic": "sforzando",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 11.2,
+"t1": 12.1,
+"b0": 9.0,
+"midi": 54,
+"vel": 122,
+"artic": "sforzando",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 12.4,
+"t1": 13.3,
+"b0": 10.0,
+"midi": 53,
+"vel": 122,
+"artic": "sforzando",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 13.6,
+"t1": 14.5,
+"b0": 11.0,
+"midi": 54,
+"vel": 122,
+"artic": "sforzando",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 15.8,
+"t1": 16.8,
+"b0": 12.0,
+"midi": 52,
+"vel": 118,
+"artic": "fortepiano",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 17.0,
+"t1": 18.0,
+"b0": 13.0,
+"midi": 54,
+"vel": 118,
+"artic": "fortepiano",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 18.2,
+"t1": 19.2,
+"b0": 14.0,
+"midi": 53,
+"vel": 118,
+"artic": "fortepiano",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 19.4,
+"t1": 20.4,
+"b0": 15.0,
+"midi": 54,
+"vel": 118,
+"artic": "fortepiano",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 21.6,
+"t1": 21.72,
+"b0": 16.0,
+"midi": 52,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 21.95,
+"t1": 22.07,
+"b0": 17.0,
+"midi": 53,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 22.3,
+"t1": 22.42,
+"b0": 18.0,
+"midi": 54,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 22.65,
+"t1": 22.77,
+"b0": 19.0,
+"midi": 53,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 23.0,
+"t1": 23.12,
+"b0": 20.0,
+"midi": 52,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 23.35,
+"t1": 23.47,
+"b0": 21.0,
+"midi": 53,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 23.7,
+"t1": 23.82,
+"b0": 22.0,
+"midi": 54,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 24.05,
+"t1": 24.17,
+"b0": 23.0,
+"midi": 52,
+"vel": 82,
+"artic": "spiccato",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 25.4,
+"t1": 25.49,
+"b0": 24.0,
+"midi": 59,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 25.55,
+"t1": 25.64,
+"b0": 25.0,
+"midi": 60,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 25.7,
+"t1": 25.79,
+"b0": 26.0,
+"midi": 59,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 25.85,
+"t1": 25.94,
+"b0": 27.0,
+"midi": 60,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 26.0,
+"t1": 26.09,
+"b0": 28.0,
+"midi": 59,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 26.15,
+"t1": 26.24,
+"b0": 29.0,
+"midi": 60,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 26.3,
+"t1": 26.39,
+"b0": 30.0,
+"midi": 59,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 26.45,
+"t1": 26.54,
+"b0": 31.0,
+"midi": 60,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 26.6,
+"t1": 26.69,
+"b0": 32.0,
+"midi": 59,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 26.75,
+"t1": 26.84,
+"b0": 33.0,
+"midi": 60,
+"vel": 72,
+"artic": "sautille",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 27.9,
+"t1": 27.95,
+"b0": 34.0,
+"midi": 54,
+"vel": 96,
+"artic": "ricochet",
+"src": "spec",
+"slur": 11,
+"slur_pos": null
+},
+{
+"t0": 28.1,
+"t1": 28.15,
+"b0": 35.0,
+"midi": 54,
+"vel": 96,
+"artic": "ricochet",
+"src": "spec",
+"slur": 11,
+"slur_pos": null
+},
+{
+"t0": 28.256,
+"t1": 28.306,
+"b0": 36.0,
+"midi": 54,
+"vel": 96,
+"artic": "ricochet",
+"src": "spec",
+"slur": 11,
+"slur_pos": null
+},
+{
+"t0": 28.378,
+"t1": 28.428,
+"b0": 37.0,
+"midi": 54,
+"vel": 96,
+"artic": "ricochet",
+"src": "spec",
+"slur": 11,
+"slur_pos": null
+},
+{
+"t0": 28.473,
+"t1": 28.523,
+"b0": 38.0,
+"midi": 54,
+"vel": 96,
+"artic": "ricochet",
+"src": "spec",
+"slur": 11,
+"slur_pos": null
+},
+{
+"t0": 28.547,
+"t1": 28.597,
+"b0": 39.0,
+"midi": 54,
+"vel": 96,
+"artic": "ricochet",
+"src": "spec",
+"slur": 11,
+"slur_pos": null
+},
+{
+"t0": 29.547,
+"t1": 29.597,
+"b0": 40.0,
+"midi": 57,
+"vel": 112,
+"artic": "ricochet",
+"src": "spec",
+"slur": 12,
+"slur_pos": null
+},
+{
+"t0": 29.767,
+"t1": 29.817,
+"b0": 41.0,
+"midi": 57,
+"vel": 112,
+"artic": "ricochet",
+"src": "spec",
+"slur": 12,
+"slur_pos": null
+},
+{
+"t0": 29.938,
+"t1": 29.988,
+"b0": 42.0,
+"midi": 57,
+"vel": 112,
+"artic": "ricochet",
+"src": "spec",
+"slur": 12,
+"slur_pos": null
+},
+{
+"t0": 30.072,
+"t1": 30.122,
+"b0": 43.0,
+"midi": 57,
+"vel": 112,
+"artic": "ricochet",
+"src": "spec",
+"slur": 12,
+"slur_pos": null
+},
+{
+"t0": 30.176,
+"t1": 30.226,
+"b0": 44.0,
+"midi": 57,
+"vel": 112,
+"artic": "ricochet",
+"src": "spec",
+"slur": 12,
+"slur_pos": null
+},
+{
+"t0": 30.258,
+"t1": 30.308,
+"b0": 45.0,
+"midi": 57,
+"vel": 112,
+"artic": "ricochet",
+"src": "spec",
+"slur": 12,
+"slur_pos": null
+},
+{
+"t0": 31.358,
+"t1": 31.458,
+"b0": 46.0,
+"midi": 52,
+"vel": 85,
+"artic": "col_legno_battuto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 31.758,
+"t1": 31.858,
+"b0": 47.0,
+"midi": 54,
+"vel": 85,
+"artic": "col_legno_battuto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 32.158,
+"t1": 32.258,
+"b0": 48.0,
+"midi": 53,
+"vel": 85,
+"artic": "col_legno_battuto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 32.558,
+"t1": 32.658,
+"b0": 49.0,
+"midi": 54,
+"vel": 85,
+"artic": "col_legno_battuto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 32.958,
+"t1": 33.058,
+"b0": 50.0,
+"midi": 52,
+"vel": 85,
+"artic": "col_legno_battuto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 33.358,
+"t1": 33.458,
+"b0": 51.0,
+"midi": 53,
+"vel": 85,
+"artic": "col_legno_battuto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 34.758,
+"t1": 35.658,
+"b0": 52.0,
+"midi": 52,
+"vel": 70,
+"artic": "col_legno_tratto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 35.758,
+"t1": 36.658,
+"b0": 53.0,
+"midi": 54,
+"vel": 70,
+"artic": "col_legno_tratto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 36.758,
+"t1": 37.658,
+"b0": 54.0,
+"midi": 53,
+"vel": 70,
+"artic": "col_legno_tratto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 38.758,
+"t1": 39.708,
+"b0": 55.0,
+"midi": 52,
+"vel": 55,
+"artic": "sul_tasto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 39.758,
+"t1": 40.708,
+"b0": 56.0,
+"midi": 54,
+"vel": 55,
+"artic": "sul_tasto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 40.758,
+"t1": 41.708,
+"b0": 57.0,
+"midi": 53,
+"vel": 55,
+"artic": "sul_tasto",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 42.758,
+"t1": 43.708,
+"b0": 58.0,
+"midi": 52,
+"vel": 95,
+"artic": "sul_ponticello",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 43.758,
+"t1": 44.708,
+"b0": 59.0,
+"midi": 54,
+"vel": 95,
+"artic": "sul_ponticello",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 44.758,
+"t1": 45.708,
+"b0": 60.0,
+"midi": 53,
+"vel": 95,
+"artic": "sul_ponticello",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 46.758,
+"t1": 47.608,
+"b0": 61.0,
+"midi": 52,
+"vel": 25,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 47.658,
+"t1": 48.508,
+"b0": 62.0,
+"midi": 53,
+"vel": 50,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 48.558,
+"t1": 49.408,
+"b0": 63.0,
+"midi": 54,
+"vel": 80,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 49.458,
+"t1": 50.308,
+"b0": 64.0,
+"midi": 53,
+"vel": 110,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 50.358,
+"t1": 51.208,
+"b0": 65.0,
+"midi": 52,
+"vel": 127,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 52.258,
+"t1": 55.258,
+"b0": 66.0,
+"midi": 52,
+"vel": 50,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 55.458,
+"t1": 58.458,
+"b0": 67.0,
+"midi": 54,
+"vel": 50,
+"artic": "detache",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 59.658,
+"t1": 61.458,
+"b0": 68.0,
+"midi": 59,
+"vel": 60,
+"artic": "tremolo",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 61.658,
+"t1": 63.458,
+"b0": 69.0,
+"midi": 59,
+"vel": 100,
+"artic": "tremolo",
+"src": "spec",
+"slur": null,
+"slur_pos": null
+},
+{
+"t0": 64.658,
+"t1": 64.798,
+"b0": 70.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 64.808,
+"t1": 64.948,
+"b0": 71.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 64.958,
+"t1": 65.098,
+"b0": 72.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 65.108,
+"t1": 65.248,
+"b0": 73.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 65.258,
+"t1": 65.398,
+"b0": 74.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 65.408,
+"t1": 65.548,
+"b0": 75.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 65.558,
+"t1": 65.698,
+"b0": 76.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 65.708,
+"t1": 65.848,
+"b0": 77.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 65.858,
+"t1": 65.998,
+"b0": 78.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 66.008,
+"t1": 66.148,
+"b0": 79.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 66.158,
+"t1": 66.298,
+"b0": 80.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+},
+{
+"t0": 66.308,
+"t1": 66.448,
+"b0": 81.0,
+"midi": 59,
+"vel": 85,
+"artic": "tremolo_measured",
+"src": "spec",
+"slur": 21,
+"slur_pos": null
+}
+],
+"lead": 0.8,
+"tail": 1.0,
+"bars": [
+{
+"label": "detache natural path",
+"t0": 0.8,
+"t1": 3.96
+},
+{
+"label": "swerve accent",
+"t0": 5.0,
+"t1": 8.5
+},
+{
+"label": "sforzando",
+"t0": 10.0,
+"t1": 14.5
+},
+{
+"label": "fortepiano",
+"t0": 15.8,
+"t1": 20.4
+},
+{
+"label": "spiccato",
+"t0": 21.6,
+"t1": 24.17
+},
+{
+"label": "sautille",
+"t0": 25.4,
+"t1": 26.84
+},
+{
+"label": "ricochet",
+"t0": 27.9,
+"t1": 30.308
+},
+{
+"label": "col legno battuto",
+"t0": 31.358,
+"t1": 33.458
+},
+{
+"label": "col legno tratto",
+"t0": 34.758,
+"t1": 37.658
+},
+{
+"label": "sul tasto",
+"t0": 38.758,
+"t1": 41.708
+},
+{
+"label": "sul ponticello",
+"t0": 42.758,
+"t1": 45.708
+},
+{
+"label": "contact drift soft to loud",
+"t0": 46.758,
+"t1": 51.208
+},
+{
+"label": "full bow natural path",
+"t0": 52.258,
+"t1": 58.458
+},
+{
+"label": "tremolo",
+"t0": 59.658,
+"t1": 63.458
+},
+{
+"label": "measured tremolo",
+"t0": 64.658,
+"t1": 66.448
+}
+],
+"vibrato": false
+}

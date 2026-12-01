@@ -1,0 +1,338 @@
+{
+"name": "borodin_notturno_m3_b1-6",
+"key": "stress_borodin_notturno_m3_b1-6_{h}_{lab}_v001",
+"title": "Stress Borodin String Quartet No. 2, mvt 3 (Notturno), cello bars 1-6: the solo cantabile, A3-A4 ({h}, {sc} cello)",
+"piece": "Borodin String Quartet No. 2, mvt 3 (Notturno), cello bars 1-6: the solo cantabile, A3-A4",
+"source": "OpenScore String Quartets (CC0): sq10675759_borodin2.mxl, mvt 3, bars 1-6; tempo as the score reads (no tempo mark: 120 bpm quarter)",
+"notes": [
+{
+"b0": 1.0,
+"midi": 69,
+"vel": 86,
+"artic": "accent",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent"
+],
+"dyn": "mf",
+"measure": "1",
+"orig": 0,
+"t0": 0.8,
+"t1": 1.8
+},
+{
+"b0": 3.0,
+"midi": 68,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": 252,
+"slur_pos": "mid",
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "2",
+"orig": 1,
+"t0": 1.8,
+"t1": 1.9667
+},
+{
+"b0": 3.3333,
+"midi": 66,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "2",
+"orig": 2,
+"t0": 1.9667,
+"t1": 2.1333
+},
+{
+"b0": 3.6667,
+"midi": 68,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "2",
+"orig": 3,
+"t0": 2.1333,
+"t1": 2.3
+},
+{
+"b0": 4.0,
+"midi": 64,
+"vel": 76,
+"artic": "sustain",
+"src": "inferred",
+"slur": null,
+"slur_pos": null,
+"marks": [],
+"dyn": "mf",
+"measure": "2",
+"orig": 4,
+"t0": 2.3,
+"t1": 3.3
+},
+{
+"b0": 6.0,
+"midi": 62,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": 253,
+"slur_pos": "first",
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "3",
+"orig": 5,
+"t0": 3.3,
+"t1": 3.425
+},
+{
+"b0": 6.25,
+"midi": 64,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": 253,
+"slur_pos": "mid",
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "3",
+"orig": 6,
+"t0": 3.425,
+"t1": 3.55
+},
+{
+"b0": 6.5,
+"midi": 62,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": 253,
+"slur_pos": "mid",
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "3",
+"orig": 7,
+"t0": 3.55,
+"t1": 3.675
+},
+{
+"b0": 6.75,
+"midi": 64,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": 253,
+"slur_pos": "last",
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "3",
+"orig": 8,
+"t0": 3.675,
+"t1": 3.8
+},
+{
+"b0": 7.0,
+"midi": 66,
+"vel": 76,
+"artic": "sustain",
+"src": "inferred",
+"slur": null,
+"slur_pos": null,
+"marks": [],
+"dyn": "mf",
+"measure": "3",
+"orig": 9,
+"t0": 3.8,
+"t1": 4.8
+},
+{
+"b0": 9.0,
+"midi": 64,
+"vel": 86,
+"artic": "accent",
+"src": "xml",
+"slur": 254,
+"slur_pos": "first",
+"marks": [
+"accent"
+],
+"dyn": "mf",
+"measure": "4",
+"orig": 10,
+"t0": 4.8,
+"t1": 5.3
+},
+{
+"b0": 10.0,
+"midi": 59,
+"vel": 76,
+"artic": "legato",
+"src": "xml",
+"slur": 254,
+"slur_pos": "last",
+"marks": [],
+"dyn": "mf",
+"measure": "4",
+"orig": 11,
+"t0": 5.3,
+"t1": 5.55
+},
+{
+"b0": 11.0,
+"midi": 64,
+"vel": 86,
+"artic": "accent",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent"
+],
+"dyn": "mf",
+"measure": "4",
+"orig": 12,
+"t0": 5.8,
+"t1": 6.55
+},
+{
+"b0": 12.5,
+"midi": 66,
+"vel": 86,
+"artic": "accent",
+"src": "xml",
+"slur": 255,
+"slur_pos": "mid",
+"marks": [
+"accent"
+],
+"dyn": "mf",
+"measure": "5",
+"orig": 14,
+"t0": 6.55,
+"t1": 7.3
+},
+{
+"b0": 14.0,
+"midi": 64,
+"vel": 76,
+"artic": "legato",
+"src": "xml",
+"slur": 255,
+"slur_pos": "last",
+"marks": [],
+"dyn": "mf",
+"measure": "5",
+"orig": 15,
+"t0": 7.3,
+"t1": 7.55
+},
+{
+"b0": 14.5,
+"midi": 62,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": 256,
+"slur_pos": "mid",
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "6",
+"orig": 16,
+"t0": 7.55,
+"t1": 7.7167
+},
+{
+"b0": 14.8333,
+"midi": 61,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "6",
+"orig": 17,
+"t0": 7.7167,
+"t1": 7.8833
+},
+{
+"b0": 15.1667,
+"midi": 62,
+"vel": 76,
+"artic": "portato",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"detached-legato"
+],
+"dyn": "mf",
+"measure": "6",
+"orig": 18,
+"t0": 7.8833,
+"t1": 8.05
+},
+{
+"b0": 15.5,
+"midi": 59,
+"vel": 76,
+"artic": "sustain",
+"src": "inferred",
+"slur": null,
+"slur_pos": null,
+"marks": [],
+"dyn": "mf",
+"measure": "6",
+"orig": 19,
+"t0": 8.05,
+"t1": 9.05
+}
+],
+"lead": 0.8,
+"tail": 1.0,
+"vibrato": true,
+"regimes": [
+"slow cantabile + vibrato",
+"high positions"
+],
+"licence": "CC0 (OpenScore)",
+"planner": "bow",
+"bars": [
+{
+"label": "borodin_notturno_m3_b1-6",
+"t0": 0.8,
+"t1": 9.05
+}
+]
+}

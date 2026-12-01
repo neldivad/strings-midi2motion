@@ -1,0 +1,1878 @@
+{
+ "library": "Karoryfer x bigcat cello (sfzinstruments/karoryfer-bigcat.cello)",
+ "licence": "CC0-1.0",
+ "instrument": "solo cello (one player)",
+ "format": "MP3 mono 44.1 kHz (cut and compressed by tools/cut_sounds.py from the library's original files)",
+ "midi_naming": "file octave N: sounding MIDI = 12*(N+2)+pitch class, so C1.wav = MIDI 36 = C2 (65.4 Hz); measured by autocorrelation. The library's SFZ maps them one octave lower (sfz_key = root_midi - 12).",
+ "sampled_range_midi": [
+  36,
+  84
+ ],
+ "base_dir": "bigcat_cello",
+ "articulations": {
+  "sustain": {
+   "kind": "long",
+   "loop": false,
+   "vibrato_in_samples": false,
+   "note": "single player, no vibrato, no loop points: ~4-6.6 s then ends abruptly; fade it. d/g = 2 round robins.",
+   "zones": [
+    {
+     "root_midi": 36,
+     "lo_midi": 0,
+     "hi_midi": 37,
+     "sfz_key": 24,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o3/C1_p_d.mp3",
+        "sustain/p/o3/C1_p_g.mp3"
+       ],
+       "durations_s": [
+        6.583,
+        6.61
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o3/C1_mp_d.mp3",
+        "sustain/mp/o3/C1_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.505,
+        5.19
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o3/C1_mf_d.mp3",
+        "sustain/mf/o3/C1_mf_g.mp3"
+       ],
+       "durations_s": [
+        5.122,
+        4.998
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o3/C1_f_d.mp3",
+        "sustain/f/o3/C1_f_g.mp3"
+       ],
+       "durations_s": [
+        5.073,
+        5.872
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 39,
+     "lo_midi": 38,
+     "hi_midi": 40,
+     "sfz_key": 27,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o3/Eb1_p_d.mp3",
+        "sustain/p/o3/Eb1_p_g.mp3"
+       ],
+       "durations_s": [
+        5.296,
+        6.644
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o3/Eb1_mp_d.mp3",
+        "sustain/mp/o3/Eb1_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.778,
+        5.508
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o3/Eb1_mf_d.mp3",
+        "sustain/mf/o3/Eb1_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.99,
+        5.08
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o3/Eb1_f_d.mp3",
+        "sustain/f/o3/Eb1_f_g.mp3"
+       ],
+       "durations_s": [
+        5.082,
+        5.276
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 42,
+     "lo_midi": 41,
+     "hi_midi": 43,
+     "sfz_key": 30,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o3/Gb1_p_d.mp3",
+        "sustain/p/o3/Gb1_p_g.mp3"
+       ],
+       "durations_s": [
+        3.187,
+        5.335
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o3/Gb1_mp_d.mp3",
+        "sustain/mp/o3/Gb1_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.239,
+        4.579
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o3/Gb1_mf_d.mp3",
+        "sustain/mf/o3/Gb1_mf_g.mp3"
+       ],
+       "durations_s": [
+        5.241,
+        5.264
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o3/Gb1_f_d.mp3",
+        "sustain/f/o3/Gb1_f_g.mp3"
+       ],
+       "durations_s": [
+        5.502,
+        5.371
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 45,
+     "lo_midi": 44,
+     "hi_midi": 46,
+     "sfz_key": 33,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o3/A1_p_d.mp3",
+        "sustain/p/o3/A1_p_g.mp3"
+       ],
+       "durations_s": [
+        4.9,
+        5.428
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o3/A1_mp_d.mp3",
+        "sustain/mp/o3/A1_mp_g.mp3"
+       ],
+       "durations_s": [
+        3.847,
+        4.494
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o3/A1_mf_d.mp3",
+        "sustain/mf/o3/A1_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.238,
+        4.307
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o3/A1_f_d.mp3",
+        "sustain/f/o3/A1_f_g.mp3"
+       ],
+       "durations_s": [
+        4.725,
+        4.946
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 48,
+     "lo_midi": 47,
+     "hi_midi": 49,
+     "sfz_key": 36,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o4/C2_p_d.mp3",
+        "sustain/p/o4/C2_p_g.mp3"
+       ],
+       "durations_s": [
+        5.04,
+        6.223
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o4/C2_mp_d.mp3",
+        "sustain/mp/o4/C2_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.821,
+        7.258
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o4/C2_mf_d.mp3",
+        "sustain/mf/o4/C2_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.224,
+        6.335
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o4/C2_f_d.mp3",
+        "sustain/f/o4/C2_f_g.mp3"
+       ],
+       "durations_s": [
+        4.327,
+        4.536
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 51,
+     "lo_midi": 50,
+     "hi_midi": 52,
+     "sfz_key": 39,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o4/Eb2_p_d.mp3",
+        "sustain/p/o4/Eb2_p_g.mp3"
+       ],
+       "durations_s": [
+        5.061,
+        5.657
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o4/Eb2_mp_d.mp3",
+        "sustain/mp/o4/Eb2_mp_g.mp3"
+       ],
+       "durations_s": [
+        4.566,
+        4.563
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o4/Eb2_mf_d.mp3",
+        "sustain/mf/o4/Eb2_mf_g.mp3"
+       ],
+       "durations_s": [
+        3.982,
+        4.865
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o4/Eb2_f_d.mp3",
+        "sustain/f/o4/Eb2_f_g.mp3"
+       ],
+       "durations_s": [
+        4.119,
+        4.477
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 54,
+     "lo_midi": 53,
+     "hi_midi": 55,
+     "sfz_key": 42,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o4/Gb2_p_d.mp3",
+        "sustain/p/o4/Gb2_p_g.mp3"
+       ],
+       "durations_s": [
+        4.403,
+        5.588
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o4/Gb2_mp_d.mp3",
+        "sustain/mp/o4/Gb2_mp_g.mp3"
+       ],
+       "durations_s": [
+        4.246,
+        4.58
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o4/Gb2_mf_d.mp3",
+        "sustain/mf/o4/Gb2_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.202,
+        4.504
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o4/Gb2_f_d.mp3",
+        "sustain/f/o4/Gb2_f_g.mp3"
+       ],
+       "durations_s": [
+        4.483,
+        5.05
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 57,
+     "lo_midi": 56,
+     "hi_midi": 58,
+     "sfz_key": 45,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o4/A2_p_d.mp3",
+        "sustain/p/o4/A2_p_g.mp3"
+       ],
+       "durations_s": [
+        4.665,
+        6.711
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o4/A2_mp_d.mp3",
+        "sustain/mp/o4/A2_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.385,
+        4.912
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o4/A2_mf_d.mp3",
+        "sustain/mf/o4/A2_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.384,
+        4.153
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o4/A2_f_d.mp3",
+        "sustain/f/o4/A2_f_g.mp3"
+       ],
+       "durations_s": [
+        4.247,
+        4.046
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 60,
+     "lo_midi": 59,
+     "hi_midi": 61,
+     "sfz_key": 48,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o5/C3_p_d.mp3",
+        "sustain/p/o5/C3_p_g.mp3"
+       ],
+       "durations_s": [
+        3.566,
+        4.968
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o5/C3_mp_d.mp3",
+        "sustain/mp/o5/C3_mp_g.mp3"
+       ],
+       "durations_s": [
+        4.916,
+        4.921
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o5/C3_mf_d.mp3",
+        "sustain/mf/o5/C3_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.506,
+        4.426
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o5/C3_f_d.mp3",
+        "sustain/f/o5/C3_f_g.mp3"
+       ],
+       "durations_s": [
+        4.153,
+        4.818
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 63,
+     "lo_midi": 62,
+     "hi_midi": 64,
+     "sfz_key": 51,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o5/Eb3_p_d.mp3",
+        "sustain/p/o5/Eb3_p_g.mp3"
+       ],
+       "durations_s": [
+        4.426,
+        5.151
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o5/Eb3_mp_d.mp3",
+        "sustain/mp/o5/Eb3_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.078,
+        4.568
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o5/Eb3_mf_d.mp3",
+        "sustain/mf/o5/Eb3_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.362,
+        4.93
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o5/Eb3_f_d.mp3",
+        "sustain/f/o5/Eb3_f_g.mp3"
+       ],
+       "durations_s": [
+        4.165,
+        5.33
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 66,
+     "lo_midi": 65,
+     "hi_midi": 67,
+     "sfz_key": 54,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "sustain/p/o5/Gb3_p_d.mp3",
+        "sustain/p/o5/Gb3_p_g.mp3"
+       ],
+       "durations_s": [
+        5.28,
+        5.993
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "sustain/mp/o5/Gb3_mp_d.mp3",
+        "sustain/mp/o5/Gb3_mp_g.mp3"
+       ],
+       "durations_s": [
+        5.282,
+        4.491
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "sustain/mf/o5/Gb3_mf_d.mp3",
+        "sustain/mf/o5/Gb3_mf_g.mp3"
+       ],
+       "durations_s": [
+        4.695,
+        4.29
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "sustain/f/o5/Gb3_f_d.mp3",
+        "sustain/f/o5/Gb3_f_g.mp3"
+       ],
+       "durations_s": [
+        3.724,
+        4.018
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "staccato": {
+   "kind": "short",
+   "note": "4 dynamic layers, 3-4 round robins per layer (a few have 3); p and mp files of the Eb/Gb roots are named without the underscore (Eb2_p1.wav).",
+   "zones": [
+    {
+     "root_midi": 36,
+     "lo_midi": 0,
+     "hi_midi": 37,
+     "sfz_key": 24,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o3/C1_p_1.mp3",
+        "staccato/p/o3/C1_p_2.mp3",
+        "staccato/p/o3/C1_p_3.mp3",
+        "staccato/p/o3/C1_p_4.mp3"
+       ],
+       "durations_s": [
+        0.764,
+        0.762,
+        0.79,
+        0.716
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o3/C1_mp_1.mp3",
+        "staccato/mp/o3/C1_mp_2.mp3",
+        "staccato/mp/o3/C1_mp_3.mp3",
+        "staccato/mp/o3/C1_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.757,
+        0.887,
+        0.635,
+        0.655
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o3/C1_mf_1.mp3",
+        "staccato/mf/o3/C1_mf_2.mp3",
+        "staccato/mf/o3/C1_mf_3.mp3"
+       ],
+       "durations_s": [
+        0.649,
+        0.656,
+        0.672
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o3/C1_f_1.mp3",
+        "staccato/f/o3/C1_f_2.mp3",
+        "staccato/f/o3/C1_f_3.mp3",
+        "staccato/f/o3/C1_f_4.mp3"
+       ],
+       "durations_s": [
+        0.749,
+        0.721,
+        0.75,
+        2.0
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 39,
+     "lo_midi": 38,
+     "hi_midi": 40,
+     "sfz_key": 27,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o3/Eb1_p_1.mp3",
+        "staccato/p/o3/Eb1_p_2.mp3",
+        "staccato/p/o3/Eb1_p_3.mp3",
+        "staccato/p/o3/Eb1_p_4.mp3"
+       ],
+       "durations_s": [
+        0.809,
+        0.974,
+        0.887,
+        1.007
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o3/Eb1_mp_1.mp3",
+        "staccato/mp/o3/Eb1_mp_2.mp3",
+        "staccato/mp/o3/Eb1_mp_3.mp3",
+        "staccato/mp/o3/Eb1_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.846,
+        1.001,
+        0.824,
+        0.86
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o3/Eb1_mf_1.mp3",
+        "staccato/mf/o3/Eb1_mf_2.mp3",
+        "staccato/mf/o3/Eb1_mf_3.mp3",
+        "staccato/mf/o3/Eb1_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.795,
+        0.875,
+        0.72,
+        0.813
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o3/Eb1_f_1.mp3",
+        "staccato/f/o3/Eb1_f_2.mp3",
+        "staccato/f/o3/Eb1_f_3.mp3",
+        "staccato/f/o3/Eb1_f_4.mp3"
+       ],
+       "durations_s": [
+        0.914,
+        0.809,
+        0.752,
+        1.123
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 42,
+     "lo_midi": 41,
+     "hi_midi": 43,
+     "sfz_key": 30,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o3/Gb1_p_1.mp3",
+        "staccato/p/o3/Gb1_p_2.mp3",
+        "staccato/p/o3/Gb1_p_3.mp3",
+        "staccato/p/o3/Gb1_p_4.mp3"
+       ],
+       "durations_s": [
+        0.985,
+        1.041,
+        1.064,
+        0.926
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o3/Gb1_mp_1.mp3",
+        "staccato/mp/o3/Gb1_mp_2.mp3",
+        "staccato/mp/o3/Gb1_mp_3.mp3",
+        "staccato/mp/o3/Gb1_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.925,
+        1.125,
+        0.96,
+        1.084
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o3/Gb1_mf_1.mp3",
+        "staccato/mf/o3/Gb1_mf_2.mp3",
+        "staccato/mf/o3/Gb1_mf_3.mp3",
+        "staccato/mf/o3/Gb1_mf_4.mp3"
+       ],
+       "durations_s": [
+        1.011,
+        0.976,
+        0.951,
+        0.956
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o3/Gb1_f_1.mp3",
+        "staccato/f/o3/Gb1_f_2.mp3",
+        "staccato/f/o3/Gb1_f_3.mp3",
+        "staccato/f/o3/Gb1_f_4.mp3"
+       ],
+       "durations_s": [
+        0.991,
+        1.063,
+        0.872,
+        1.312
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 45,
+     "lo_midi": 44,
+     "hi_midi": 46,
+     "sfz_key": 33,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o3/A1_p_1.mp3",
+        "staccato/p/o3/A1_p_2.mp3",
+        "staccato/p/o3/A1_p_3.mp3",
+        "staccato/p/o3/A1_p_4.mp3"
+       ],
+       "durations_s": [
+        0.896,
+        0.896,
+        0.896,
+        0.896
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o3/A1_mp_1.mp3",
+        "staccato/mp/o3/A1_mp_2.mp3",
+        "staccato/mp/o3/A1_mp_3.mp3",
+        "staccato/mp/o3/A1_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.961,
+        1.045,
+        0.927,
+        1.013
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o3/A1_mf_1.mp3",
+        "staccato/mf/o3/A1_mf_2.mp3",
+        "staccato/mf/o3/A1_mf_3.mp3",
+        "staccato/mf/o3/A1_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.937,
+        0.936,
+        0.93,
+        0.973
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o3/A1_f_1.mp3",
+        "staccato/f/o3/A1_f_2.mp3",
+        "staccato/f/o3/A1_f_3.mp3",
+        "staccato/f/o3/A1_f_4.mp3"
+       ],
+       "durations_s": [
+        0.951,
+        1.058,
+        0.99,
+        1.135
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 48,
+     "lo_midi": 47,
+     "hi_midi": 49,
+     "sfz_key": 36,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o4/C2_p_1.mp3",
+        "staccato/p/o4/C2_p_2.mp3",
+        "staccato/p/o4/C2_p_3.mp3",
+        "staccato/p/o4/C2_p_4.mp3"
+       ],
+       "durations_s": [
+        0.993,
+        0.918,
+        0.921,
+        0.91
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o4/C2_mp_1.mp3",
+        "staccato/mp/o4/C2_mp_2.mp3",
+        "staccato/mp/o4/C2_mp_3.mp3",
+        "staccato/mp/o4/C2_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.976,
+        0.886,
+        0.885,
+        0.935
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o4/C2_mf_1.mp3",
+        "staccato/mf/o4/C2_mf_2.mp3",
+        "staccato/mf/o4/C2_mf_3.mp3",
+        "staccato/mf/o4/C2_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.896,
+        0.886,
+        0.979,
+        0.924
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o4/C2_f_1.mp3",
+        "staccato/f/o4/C2_f_2.mp3",
+        "staccato/f/o4/C2_f_3.mp3",
+        "staccato/f/o4/C2_f_4.mp3"
+       ],
+       "durations_s": [
+        0.891,
+        0.945,
+        0.957,
+        0.996
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 51,
+     "lo_midi": 50,
+     "hi_midi": 52,
+     "sfz_key": 39,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o4/Eb2_p1.mp3",
+        "staccato/p/o4/Eb2_p2.mp3",
+        "staccato/p/o4/Eb2_p3.mp3",
+        "staccato/p/o4/Eb2_p4.mp3"
+       ],
+       "durations_s": [
+        0.882,
+        0.962,
+        0.87,
+        0.791
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o4/Eb2_mp1.mp3",
+        "staccato/mp/o4/Eb2_mp2.mp3",
+        "staccato/mp/o4/Eb2_mp3.mp3",
+        "staccato/mp/o4/Eb2_mp4.mp3"
+       ],
+       "durations_s": [
+        0.873,
+        0.868,
+        0.895,
+        0.98
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o4/Eb2_mf_1.mp3",
+        "staccato/mf/o4/Eb2_mf_2.mp3",
+        "staccato/mf/o4/Eb2_mf_3.mp3",
+        "staccato/mf/o4/Eb2_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.868,
+        0.886,
+        0.866,
+        0.901
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o4/Eb2_f_1.mp3",
+        "staccato/f/o4/Eb2_f_2.mp3",
+        "staccato/f/o4/Eb2_f_3.mp3",
+        "staccato/f/o4/Eb2_f_4.mp3"
+       ],
+       "durations_s": [
+        0.84,
+        0.902,
+        0.852,
+        0.913
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 54,
+     "lo_midi": 53,
+     "hi_midi": 55,
+     "sfz_key": 42,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o4/Gb2_p1.mp3",
+        "staccato/p/o4/Gb2_p2.mp3",
+        "staccato/p/o4/Gb2_p3.mp3",
+        "staccato/p/o4/Gb2_p4.mp3"
+       ],
+       "durations_s": [
+        0.866,
+        1.069,
+        0.942,
+        0.964
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o4/Gb2_mp1.mp3",
+        "staccato/mp/o4/Gb2_mp2.mp3",
+        "staccato/mp/o4/Gb2_mp3.mp3",
+        "staccato/mp/o4/Gb2_mp4.mp3"
+       ],
+       "durations_s": [
+        0.774,
+        0.924,
+        0.867,
+        0.906
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o4/Gb2_mf_1.mp3",
+        "staccato/mf/o4/Gb2_mf_2.mp3",
+        "staccato/mf/o4/Gb2_mf_3.mp3",
+        "staccato/mf/o4/Gb2_mf_4.mp3"
+       ],
+       "durations_s": [
+        1.009,
+        0.786,
+        0.797,
+        1.137
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o4/Gb2_f_1.mp3",
+        "staccato/f/o4/Gb2_f_2.mp3",
+        "staccato/f/o4/Gb2_f_3.mp3",
+        "staccato/f/o4/Gb2_f_4.mp3"
+       ],
+       "durations_s": [
+        0.759,
+        0.924,
+        0.728,
+        0.916
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 57,
+     "lo_midi": 56,
+     "hi_midi": 58,
+     "sfz_key": 45,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o4/A2_p_1.mp3",
+        "staccato/p/o4/A2_p_2.mp3",
+        "staccato/p/o4/A2_p_3.mp3",
+        "staccato/p/o4/A2_p_4.mp3"
+       ],
+       "durations_s": [
+        0.777,
+        0.937,
+        1.032,
+        0.848
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o4/A2_mp_1.mp3",
+        "staccato/mp/o4/A2_mp_2.mp3",
+        "staccato/mp/o4/A2_mp_3.mp3",
+        "staccato/mp/o4/A2_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.728,
+        0.777,
+        0.717,
+        0.732
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o4/A2_mf_1.mp3",
+        "staccato/mf/o4/A2_mf_2.mp3",
+        "staccato/mf/o4/A2_mf_3.mp3",
+        "staccato/mf/o4/A2_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.716,
+        0.7,
+        0.693,
+        0.801
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o4/A2_f_1.mp3",
+        "staccato/f/o4/A2_f_2.mp3",
+        "staccato/f/o4/A2_f_3.mp3",
+        "staccato/f/o4/A2_f_4.mp3"
+       ],
+       "durations_s": [
+        0.659,
+        0.711,
+        0.715,
+        0.668
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 60,
+     "lo_midi": 59,
+     "hi_midi": 61,
+     "sfz_key": 48,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o5/C3_p_1.mp3",
+        "staccato/p/o5/C3_p_2.mp3",
+        "staccato/p/o5/C3_p_3.mp3",
+        "staccato/p/o5/C3_p_4.mp3"
+       ],
+       "durations_s": [
+        0.835,
+        0.97,
+        0.981,
+        0.896
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o5/C3_mp_1.mp3",
+        "staccato/mp/o5/C3_mp_2.mp3",
+        "staccato/mp/o5/C3_mp_3.mp3",
+        "staccato/mp/o5/C3_mp_4.mp3"
+       ],
+       "durations_s": [
+        0.906,
+        1.047,
+        0.91,
+        0.935
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o5/C3_mf_1.mp3",
+        "staccato/mf/o5/C3_mf_2.mp3",
+        "staccato/mf/o5/C3_mf_3.mp3",
+        "staccato/mf/o5/C3_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.916,
+        0.886,
+        0.831,
+        0.834
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o5/C3_f_1.mp3",
+        "staccato/f/o5/C3_f_2.mp3",
+        "staccato/f/o5/C3_f_3.mp3",
+        "staccato/f/o5/C3_f_4.mp3"
+       ],
+       "durations_s": [
+        0.874,
+        0.896,
+        0.922,
+        0.896
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 63,
+     "lo_midi": 62,
+     "hi_midi": 64,
+     "sfz_key": 51,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o5/Eb3_p1.mp3",
+        "staccato/p/o5/Eb3_p2.mp3",
+        "staccato/p/o5/Eb3_p3.mp3",
+        "staccato/p/o5/Eb3_p4.mp3"
+       ],
+       "durations_s": [
+        0.532,
+        0.551,
+        0.529,
+        0.486
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o5/Eb3_mp1.mp3",
+        "staccato/mp/o5/Eb3_mp2.mp3",
+        "staccato/mp/o5/Eb3_mp3.mp3",
+        "staccato/mp/o5/Eb3_mp4.mp3"
+       ],
+       "durations_s": [
+        0.611,
+        0.57,
+        0.568,
+        0.564
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o5/Eb3_mf_1.mp3",
+        "staccato/mf/o5/Eb3_mf_2.mp3",
+        "staccato/mf/o5/Eb3_mf_3.mp3",
+        "staccato/mf/o5/Eb3_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.753,
+        0.883,
+        0.721,
+        0.872
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o5/Eb3_f_1.mp3",
+        "staccato/f/o5/Eb3_f_2.mp3",
+        "staccato/f/o5/Eb3_f_3.mp3",
+        "staccato/f/o5/Eb3_f_4.mp3"
+       ],
+       "durations_s": [
+        0.687,
+        0.722,
+        0.703,
+        0.693
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 66,
+     "lo_midi": 65,
+     "hi_midi": 67,
+     "sfz_key": 54,
+     "layers": [
+      {
+       "layer": "p",
+       "vel_lo": 1,
+       "vel_hi": 32,
+       "round_robin": [
+        "staccato/p/o5/Gb3_p1.mp3",
+        "staccato/p/o5/Gb3_p2.mp3",
+        "staccato/p/o5/Gb3_p3.mp3",
+        "staccato/p/o5/Gb3_p4.mp3"
+       ],
+       "durations_s": [
+        0.886,
+        0.838,
+        0.838,
+        0.726
+       ]
+      },
+      {
+       "layer": "mp",
+       "vel_lo": 33,
+       "vel_hi": 64,
+       "round_robin": [
+        "staccato/mp/o5/Gb3_mp1.mp3",
+        "staccato/mp/o5/Gb3_mp2.mp3",
+        "staccato/mp/o5/Gb3_mp3.mp3",
+        "staccato/mp/o5/Gb3_mp4.mp3"
+       ],
+       "durations_s": [
+        0.838,
+        0.744,
+        0.75,
+        0.819
+       ]
+      },
+      {
+       "layer": "mf",
+       "vel_lo": 65,
+       "vel_hi": 96,
+       "round_robin": [
+        "staccato/mf/o5/Gb3_mf_1.mp3",
+        "staccato/mf/o5/Gb3_mf_2.mp3",
+        "staccato/mf/o5/Gb3_mf_3.mp3",
+        "staccato/mf/o5/Gb3_mf_4.mp3"
+       ],
+       "durations_s": [
+        0.976,
+        0.928,
+        0.902,
+        0.853
+       ]
+      },
+      {
+       "layer": "f",
+       "vel_lo": 97,
+       "vel_hi": 127,
+       "round_robin": [
+        "staccato/f/o5/Gb3_f_1.mp3",
+        "staccato/f/o5/Gb3_f_2.mp3",
+        "staccato/f/o5/Gb3_f_3.mp3",
+        "staccato/f/o5/Gb3_f_4.mp3"
+       ],
+       "durations_s": [
+        0.905,
+        0.911,
+        0.949,
+        0.975
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "pizzicato": {
+   "kind": "short",
+   "note": "one dynamic layer, 4 round robins, rings 1-6 s.",
+   "zones": [
+    {
+     "root_midi": 36,
+     "lo_midi": 0,
+     "hi_midi": 37,
+     "sfz_key": 24,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o3/C1_1.mp3",
+        "pizzicato/one/o3/C1_2.mp3",
+        "pizzicato/one/o3/C1_3.mp3",
+        "pizzicato/one/o3/C1_4.mp3"
+       ],
+       "durations_s": [
+        5.809,
+        6.363,
+        7.014,
+        4.987
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 39,
+     "lo_midi": 38,
+     "hi_midi": 40,
+     "sfz_key": 27,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o3/Eb1_1.mp3",
+        "pizzicato/one/o3/Eb1_2.mp3",
+        "pizzicato/one/o3/Eb1_3.mp3",
+        "pizzicato/one/o3/Eb1_4.mp3"
+       ],
+       "durations_s": [
+        2.508,
+        3.416,
+        2.723,
+        2.263
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 42,
+     "lo_midi": 41,
+     "hi_midi": 43,
+     "sfz_key": 30,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o3/Gb1_1.mp3",
+        "pizzicato/one/o3/Gb1_2.mp3",
+        "pizzicato/one/o3/Gb1_3.mp3",
+        "pizzicato/one/o3/Gb1_4.mp3"
+       ],
+       "durations_s": [
+        2.492,
+        2.798,
+        2.56,
+        2.719
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 45,
+     "lo_midi": 44,
+     "hi_midi": 46,
+     "sfz_key": 33,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o3/A1_1.mp3",
+        "pizzicato/one/o3/A1_2.mp3",
+        "pizzicato/one/o3/A1_3.mp3",
+        "pizzicato/one/o3/A1_4.mp3"
+       ],
+       "durations_s": [
+        2.361,
+        2.382,
+        3.063,
+        2.828
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 48,
+     "lo_midi": 47,
+     "hi_midi": 49,
+     "sfz_key": 36,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o4/C2_1.mp3",
+        "pizzicato/one/o4/C2_2.mp3",
+        "pizzicato/one/o4/C2_3.mp3",
+        "pizzicato/one/o4/C2_4.mp3"
+       ],
+       "durations_s": [
+        2.745,
+        3.334,
+        2.674,
+        2.38
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 51,
+     "lo_midi": 50,
+     "hi_midi": 52,
+     "sfz_key": 39,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o4/Eb2_1.mp3",
+        "pizzicato/one/o4/Eb2_2.mp3",
+        "pizzicato/one/o4/Eb2_3.mp3",
+        "pizzicato/one/o4/Eb2_4.mp3"
+       ],
+       "durations_s": [
+        1.686,
+        1.816,
+        1.575,
+        1.42
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 54,
+     "lo_midi": 53,
+     "hi_midi": 55,
+     "sfz_key": 42,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o4/Gb2_1.mp3",
+        "pizzicato/one/o4/Gb2_2.mp3",
+        "pizzicato/one/o4/Gb2_3.mp3",
+        "pizzicato/one/o4/Gb2_4.mp3"
+       ],
+       "durations_s": [
+        2.129,
+        2.129,
+        1.929,
+        1.582
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 57,
+     "lo_midi": 56,
+     "hi_midi": 58,
+     "sfz_key": 45,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o4/A2_1.mp3",
+        "pizzicato/one/o4/A2_2.mp3",
+        "pizzicato/one/o4/A2_3.mp3",
+        "pizzicato/one/o4/A2_4.mp3"
+       ],
+       "durations_s": [
+        2.789,
+        2.589,
+        2.227,
+        2.707
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 60,
+     "lo_midi": 59,
+     "hi_midi": 61,
+     "sfz_key": 48,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o5/C3_1.mp3",
+        "pizzicato/one/o5/C3_2.mp3",
+        "pizzicato/one/o5/C3_3.mp3",
+        "pizzicato/one/o5/C3_4.mp3"
+       ],
+       "durations_s": [
+        2.114,
+        1.613,
+        2.067,
+        1.999
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 63,
+     "lo_midi": 62,
+     "hi_midi": 64,
+     "sfz_key": 51,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o5/Eb3_1.mp3",
+        "pizzicato/one/o5/Eb3_2.mp3",
+        "pizzicato/one/o5/Eb3_3.mp3",
+        "pizzicato/one/o5/Eb3_4.mp3"
+       ],
+       "durations_s": [
+        1.42,
+        1.411,
+        1.482,
+        1.56
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 66,
+     "lo_midi": 65,
+     "hi_midi": 67,
+     "sfz_key": 54,
+     "layers": [
+      {
+       "layer": "",
+       "vel_lo": 1,
+       "vel_hi": 127,
+       "round_robin": [
+        "pizzicato/one/o5/Gb3_1.mp3",
+        "pizzicato/one/o5/Gb3_2.mp3",
+        "pizzicato/one/o5/Gb3_3.mp3",
+        "pizzicato/one/o5/Gb3_4.mp3"
+       ],
+       "durations_s": [
+        1.76,
+        1.749,
+        1.676,
+        1.775
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "knocks_noises": {
+   "kind": "noise",
+   "note": "12 short body or bow knocks (stuk01-12), mono MP3",
+   "files": [
+    {
+     "file": "noises/stuk01.mp3",
+     "duration_s": 0.87
+    },
+    {
+     "file": "noises/stuk02.mp3",
+     "duration_s": 0.91
+    },
+    {
+     "file": "noises/stuk03.mp3",
+     "duration_s": 0.81
+    },
+    {
+     "file": "noises/stuk04.mp3",
+     "duration_s": 0.61
+    },
+    {
+     "file": "noises/stuk05.mp3",
+     "duration_s": 0.87
+    },
+    {
+     "file": "noises/stuk06.mp3",
+     "duration_s": 0.93
+    },
+    {
+     "file": "noises/stuk07.mp3",
+     "duration_s": 0.8
+    },
+    {
+     "file": "noises/stuk08.mp3",
+     "duration_s": 0.72
+    },
+    {
+     "file": "noises/stuk09.mp3",
+     "duration_s": 0.66
+    },
+    {
+     "file": "noises/stuk10.mp3",
+     "duration_s": 0.77
+    },
+    {
+     "file": "noises/stuk11.mp3",
+     "duration_s": 0.39
+    },
+    {
+     "file": "noises/stuk12.mp3",
+     "duration_s": 0.38
+    }
+   ]
+  }
+ },
+ "recipes": {
+  "vibrato": {
+   "how": "pitch LFO on the non-vibrato sustain samples",
+   "rate_hz": 5.5,
+   "depth_cents": 24,
+   "delay_s": 0.12,
+   "ramp_s": 0.2,
+   "origin": "the library's own SFZ: lfo pitch 22 cents max, 2-8 Hz, delay 0.5 s, fade 0.5 s"
+  },
+  "legato": {
+   "how": "next note starts at 0.35 s into the sample (skips the attack) and equal-power crossfades over 0.09 s with the previous note",
+   "origin": "ours; the library has no legato-transition samples (its SFZ uses glide on mono mode)"
+  },
+  "marcato_accent": {
+   "how": "staccato f sample layered on the sustain f sample, body eased down 0.45 over 0.4 s after a 0.12 s hold",
+   "origin": "the library's SFZ does the same (marcato = staccato attack on top of sustain)"
+  },
+  "detache": {
+   "how": "each note is its own sustain sample, 0.04 s release, alternate the d/g round robin"
+  }
+ }
+}

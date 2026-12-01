@@ -1,0 +1,5 @@
+# MuseScore's MIDI export (his MusescoreSet-3 folder): the same instrument's pizzicato and tremolo get their own MIDI channel with a GM program change (0-based numbers as MIDI carries
+# them: 42 cello arco, 45 pizzicato strings, 44 tremolo strings), so the channel's program names the articulation.
+library: MuseScore
+preset: GM export
+programs: {40: sustain, 41: sustain, 42: sustain, 43: sustain, 44: tremolo, 45: pizzicato, 48: sustain, 49: sustain, 50: sustain, 51: sustain}

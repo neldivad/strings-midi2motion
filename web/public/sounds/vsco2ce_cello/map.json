@@ -1,0 +1,422 @@
+{
+ "library": "VSCO 2 Community Edition, Cello Section (sgossner/VSCO-2-CE)",
+ "licence": "CC0-1.0 (LICENSE); Readme.txt asks for credit to Versilian Studios and not to sell the samples directly",
+ "instrument": "cello SECTION (ensemble), not a solo",
+ "format": "MP3 mono 44.1 kHz (cut and compressed by tools/cut_sounds.py from the library's original files)",
+ "midi_naming": "same octave convention as bigcat: C1.wav = MIDI 36",
+ "base_dir": "vsco2ce_cello",
+ "layer_note": "v1/v2/v3 are velocity layers (soft to loud); only v1 and v3 exist for sustain_vibrato; section and layers are not labelled in dynamics by the author",
+ "articulations": {
+  "spiccato": {
+   "kind": "short",
+   "zones": [
+    {
+     "root_midi": 36,
+     "lo_midi": 0,
+     "hi_midi": 38,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o3/spic_C1_v1_RR1.mp3",
+        "spiccato/v1/o3/spic_C1_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o3/spic_C1_v2_RR1.mp3",
+        "spiccato/v2/o3/spic_C1_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 40,
+     "lo_midi": 39,
+     "hi_midi": 41,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o3/spic_E1_v1_RR1.mp3",
+        "spiccato/v1/o3/spic_E1_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o3/spic_E1_v2_RR1.mp3",
+        "spiccato/v2/o3/spic_E1_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 43,
+     "lo_midi": 42,
+     "hi_midi": 45,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o3/spic_G1_v1_RR1.mp3",
+        "spiccato/v1/o3/spic_G1_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o3/spic_G1_v2_RR1.mp3",
+        "spiccato/v2/o3/spic_G1_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 47,
+     "lo_midi": 46,
+     "hi_midi": 48,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o3/spic_B1_v1_RR1.mp3",
+        "spiccato/v1/o3/spic_B1_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o3/spic_B1_v2_RR1.mp3",
+        "spiccato/v2/o3/spic_B1_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 50,
+     "lo_midi": 49,
+     "hi_midi": 51,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o4/spic_D2_v1_RR1.mp3",
+        "spiccato/v1/o4/spic_D2_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o4/spic_D2_v2_RR1.mp3",
+        "spiccato/v2/o4/spic_D2_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 53,
+     "lo_midi": 52,
+     "hi_midi": 55,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o4/spic_F2_v1_RR1.mp3",
+        "spiccato/v1/o4/spic_F2_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o4/spic_F2_v2_RR1.mp3",
+        "spiccato/v2/o4/spic_F2_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 57,
+     "lo_midi": 56,
+     "hi_midi": 58,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o4/spic_A2_v1_RR1.mp3",
+        "spiccato/v1/o4/spic_A2_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o4/spic_A2_v2_RR1.mp3",
+        "spiccato/v2/o4/spic_A2_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 60,
+     "lo_midi": 59,
+     "hi_midi": 62,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o5/spic_C3_v1_RR1.mp3",
+        "spiccato/v1/o5/spic_C3_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o5/spic_C3_v2_RR1.mp3",
+        "spiccato/v2/o5/spic_C3_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 64,
+     "lo_midi": 63,
+     "hi_midi": 65,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o5/spic_E3_v1_RR1.mp3",
+        "spiccato/v1/o5/spic_E3_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o5/spic_E3_v2_RR1.mp3",
+        "spiccato/v2/o5/spic_E3_v2_RR2.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 67,
+     "lo_midi": 66,
+     "hi_midi": 69,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "spiccato/v1/o5/spic_G3_v1_RR1.mp3",
+        "spiccato/v1/o5/spic_G3_v1_RR2.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "spiccato/v2/o5/spic_G3_v2_RR1.mp3",
+        "spiccato/v2/o5/spic_G3_v2_RR2.mp3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "tremolo": {
+   "kind": "long",
+   "zones": [
+    {
+     "root_midi": 36,
+     "lo_midi": 0,
+     "hi_midi": 38,
+     "layers": [
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o3/trem_C1_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 40,
+     "lo_midi": 39,
+     "hi_midi": 41,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o3/trem_E1_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o3/trem_E1_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 43,
+     "lo_midi": 42,
+     "hi_midi": 45,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o3/trem_G1_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o3/trem_G1_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 47,
+     "lo_midi": 46,
+     "hi_midi": 48,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o3/trem_B1_v1_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 50,
+     "lo_midi": 49,
+     "hi_midi": 51,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o4/trem_D2_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o4/trem_D2_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 53,
+     "lo_midi": 52,
+     "hi_midi": 55,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o4/trem_F2_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o4/trem_F2_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 57,
+     "lo_midi": 56,
+     "hi_midi": 58,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o4/trem_A2_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o4/trem_A2_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 59,
+     "lo_midi": 59,
+     "hi_midi": 59,
+     "layers": [
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o4/trem_B2_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 60,
+     "lo_midi": 60,
+     "hi_midi": 62,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o5/trem_C3_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o5/trem_C3_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 64,
+     "lo_midi": 63,
+     "hi_midi": 65,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o5/trem_E3_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o5/trem_E3_v2_1.mp3"
+       ]
+      }
+     ]
+    },
+    {
+     "root_midi": 67,
+     "lo_midi": 66,
+     "hi_midi": 69,
+     "layers": [
+      {
+       "layer": "v1",
+       "round_robin": [
+        "tremolo/v1/o5/trem_G3_v1_1.mp3"
+       ]
+      },
+      {
+       "layer": "v2",
+       "round_robin": [
+        "tremolo/v2/o5/trem_G3_v2_1.mp3"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

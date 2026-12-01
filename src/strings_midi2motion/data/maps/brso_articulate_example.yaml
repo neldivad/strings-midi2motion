@@ -1,0 +1,22 @@
+# One map per library/preset (R-617). BRSO Articulate's convention: each articulation of the instrument is sent on its own MIDI channel (1-based, as the DAW shows it),
+# the preset says which. THIS FILE IS A TEMPLATE: the numbers are the order most string presets list them in [mine, to verify against the actual .fst preset of the library he uses];
+# copy it per library (e.g. css_cello.yaml) and edit the channels / keyswitches.
+library: example
+preset: cello
+channels:            # channel -> articulation
+  1: sustain
+  2: legato
+  3: staccato
+  4: spiccato
+  5: pizzicato
+  6: tremolo
+keyswitches:         # notes below the lowest cello note (C2 = 36) are labels, never played; name or number (C4 = 60)
+  C0: sustain
+  "C#0": legato
+  D0: staccato
+  "D#0": spiccato
+  E0: pizzicato
+  F0: tremolo
+ks_below: 36
+ks_mode: latch       # a keyswitch holds until the next one
+# cc:                # an articulation selected by a CC value range, e.g. CC32: {0-9: sustain, 10-19: legato}

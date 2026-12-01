@@ -1,0 +1,81 @@
+# cello.yaml: the cello as data (R-418), the way drumkit.yaml / keyboard.yaml are for the rig lab. Read by tools/cello_lib.py; the
+# static tests, the checks and the exporter read the expanded layout, never a constant. Lengths in metres, in the INSTRUMENT frame:
+#   s = along the strings from the nut toward the bridge and the endpin (nut s = 0), w = across the strings (+ = the C-string side),
+#   n = the normal out of the front plate (the side the bow and the fingertips are on); the strings lie in the plane n = 0.
+# Sources: work/research_v001.md and work/sources_v001.md hold no cello dimensions (they are about motion data). So every number is
+#   [common] = a standard 4/4 dimension from general luthier knowledge (not re-read from a source this round), or
+#   [mine]   = a judgement or arithmetic of this lab. NOTHING here was fetched or measured. Mark any number you rely on for a production
+#   as "to verify" (a maker's spec sheet or a measured cello would settle all of them in an hour).
+# `scale` is one parameter: every length of the instrument below (not the bow, not the seat, not the player's placement) is multiplied by it.
+#   scale 1.0 = 4/4. His 2026-11-25 contract (motion_format_v001) calls 0.75 "3/4"; by string length a real 3/4 cello is about 0.93 [mine, common
+#   chart: 3/4 string ~ 64 cm], 1/2 is about 0.85 and 0.75 is below a real 1/4. The tests run several scales and say which they mean.
+
+sizes:                      # name -> scale [mine]
+  full: 1.0
+  real_3_4: 0.93
+  real_1_2: 0.85
+  contract_3_4: 0.75
+
+string:
+  length: 0.690             # vibrating length nut -> bridge [common: 27 in = 686 mm, 69 cm]
+  radius: 0.0016            # the stopped string's radius (a steel/wound cello string is 1.0-1.5 mm thick; ~3 mm with the wrap) [mine]
+  list:                     # id, open MIDI note (C2 36, G2 43, D3 50, A3 57), w at the nut and at the bridge (centre to centre) [mine from the spreads below]
+    - {id: C, open_midi: 36}
+    - {id: G, open_midi: 43}
+    - {id: D, open_midi: 50}
+    - {id: A, open_midi: 57}
+  spacing_nut: 0.0090       # centre to centre, 3 gaps = 27 mm of the 29 mm nut [mine; nut width 28-30 mm common]
+  spacing_bridge: 0.0150    # centre to centre at the bridge top, 45 mm spread [mine; bridge top width ~55 mm common]
+  arch_bridge: [0.0, 0.0030, 0.0030, 0.0]   # n of each string at the bridge (C, G, D, A): the bridge's arch lifts the middle strings [mine]
+  arch_nut: [0.0, 0.0006, 0.0006, 0.0]      # at the nut [mine]
+
+neck:
+  fingerboard_length: 0.585       # nut -> the end of the fingerboard [common: 57-60 cm]
+  fingerboard_thickness: 0.017    # [mine]
+  fingerboard_width_nut: 0.029    # [common: 28-30 mm]
+  fingerboard_width_end: 0.0525   # [common: ~50-55 mm]
+  gap_nut: 0.0010                 # string to the fingerboard surface at the nut (the nut slot height), 1 mm [mine]
+  gap_end: 0.0085                 # at the fingerboard's end (the C string ~9 mm, the A ~6 mm) [mine, common range]
+  depth_nut: 0.040                # string plane (n = 0) to the back of the neck at the nut: the thickness the thumb and fingers hold across [mine]
+  depth_heel: 0.052               # same at the heel (neck foot) [mine]
+  width_back_nut: 0.036           # the neck shaft's width at the nut [mine]
+  width_back_heel: 0.046          # [mine]
+  heel_s: 0.300                   # the neck foot: where the body starts [common: the neck meets the body about at the 7th position... 28-30 cm from the nut]
+
+body:                             # solids (the union is the body); ellipsoids as centre (s, w, n) and half-axes (s, w, n) [mine, from 4/4 outline numbers: 75.5 cm long, bouts 34.5 / 23.5 / 43.5 cm, ribs 12 cm]
+  length: 0.755                   # top of the body (heel) to the bottom edge [common]
+  top_apex_n: -0.065              # the top plate under the bridge feet: the bridge is ~9 cm high at the top; the plate vault takes ~2.5 cm off that [mine]
+  depth: 0.190                    # plate to plate incl. the vaults [common: ~19 cm at the lower bout]
+  ellipsoids:
+    upper: {c_s: 0.455, half: [0.155, 0.1725, 0.095]}     # upper bout, 34.5 cm wide
+    lower: {c_s: 0.880, half: [0.175, 0.2175, 0.095]}     # lower bout, 43.5 cm wide
+  waist: {s0: 0.560, s1: 0.760, half_w: 0.1175, half_n: 0.095}   # the C-bouts, 23.5 cm wide at the narrowest (a box between the bouts)
+
+bridge:
+  s: 0.690                        # = string.length
+  height: 0.090                   # top of the bridge above the plate [common ~ 9 cm]
+  contact_from_bridge: 0.0525     # halfway between the bridge and the end of the fingerboard (his ruling 2026-11-25; (69.0 - 58.5) / 2 cm; Chudy et al. ICA 2013 measured a mean 5.89 cm on a cello, work/research_v001.md H2)
+
+endpin:
+  button: 0.040                   # the body's bottom edge to the endpin's socket along the axis [mine]
+  default_extension: 0.45         # visible rod length [common 30-50 cm for a tall player; the tests solve it from the floor height]
+
+player:                           # where the instrument sits against the android, in the performer's space (x = the performer's left, y = back, z = up; he faces -y) [mine]
+  seat: {top_z: 0.45, c: [0.0, 0.02], size: [0.40, 0.40], thickness: 0.04}   # a chair, 45 cm seat height [common 43-46 cm]
+  feet_x: 0.20                    # each foot, from the midline
+  feet_y: -0.42                   # in front of the hip, flat on the floor
+  knee_swivel_deg: 22.0           # the knee's splay about the hip-ankle axis (rig.yaml's drum value is 3): the lower bout sits between the knees [mine]
+  tilt_back_deg: 30.0             # the string axis leans back toward the player's chest from vertical: the neck then lies by the left of the head, not in front of the face (his review of bow_D_3q, 2026-11-25) [mine]
+  lean_left_deg: 18.0             # and toward the player's left shoulder: the nut ends up ~17 cm left of the midline, the C-string peg by the left ear [mine]
+  bridge_x: -0.015                # the bridge's centre, x (the cello sits a little to the player's right of his midline) [mine]
+  bridge_z: 0.62                  # the bridge's height above the floor: the bow hand works just above the lap; the nut then falls where the cello puts it (full size: z = 1.25, by the ear) [mine]
+  back_gap: 0.015                 # the back plate is this far in front of the chest capsule at the chest height (the cello rests against the sternum) [mine]
+  trunk_lean_deg: 4.0             # the seated android's trunk lean (rig.yaml seated_neutral: 5) [mine]
+
+bow:                              # a 4/4 cello bow [common: 73 cm total, ~65 cm of hair, 80 g]; the tests scale it with the cello: bow_scale = 0.5 + 0.5 * scale [mine]
+  length: 0.730
+  hair_length: 0.650
+  grip_from_hair_start: 0.040     # where the hand's grip point sits on the bow, measured from the frog end of the hair toward the tip [mine]
+  stick_radius: 0.0075            # [mine]
+  contact_range: [0.020, 0.630]   # the hair stretch the stroke test uses (the very ends of the hair are not played) [mine]
+  tilt_deg: 12.0                  # the stick's roll about its axis from the string-plane normal, toward the fingerboard (the hair ribbon is not flat on the string) [mine]

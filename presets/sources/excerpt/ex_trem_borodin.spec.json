@@ -1,0 +1,108 @@
+{
+"name": "trem_borodin",
+"key": "ex_trem_borodin_{h}_{lab}_v001",
+"title": "Excerpt tremolo: Borodin String Quartet No. 2, mvt 3, cello bars 75-80 ({h}, {sc} cello)",
+"piece": "Excerpt: Borodin String Quartet No. 2, mvt 3, cello bars 75-80",
+"source": "OpenScore String Quartets (CC0): sq10675759_borodin2.mxl, mvt 3, bars 75-80, 120 bpm assumed (the score carries no tempo); tremolo marks read from the MusicXML (R-617 source 2)",
+"notes": [
+{
+"t0": 0.8,
+"t1": 2.3,
+"b0": 0.0,
+"midi": 53,
+"vel": 64,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "p",
+"measure": "75"
+},
+{
+"t0": 2.3,
+"t1": 3.8,
+"b0": 3.0,
+"midi": 53,
+"vel": 64,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "p",
+"measure": "76"
+},
+{
+"t0": 3.8,
+"t1": 5.3,
+"b0": 6.0,
+"midi": 53,
+"vel": 64,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "p",
+"measure": "77"
+},
+{
+"t0": 5.3,
+"t1": 6.8,
+"b0": 9.0,
+"midi": 53,
+"vel": 64,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "p",
+"measure": "78"
+},
+{
+"t0": 6.8,
+"t1": 8.3,
+"b0": 12.0,
+"midi": 54,
+"vel": 64,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "p",
+"measure": "79"
+},
+{
+"t0": 8.3,
+"t1": 9.8,
+"b0": 15.0,
+"midi": 55,
+"vel": 64,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "p",
+"measure": "80"
+}
+],
+"lead": 0.8,
+"tail": 1.0,
+"vibrato": false
+}

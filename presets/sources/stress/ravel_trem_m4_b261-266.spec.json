@@ -1,0 +1,884 @@
+{
+"name": "ravel_trem_m4_b261-266",
+"key": "stress_ravel_trem_m4_b261-266_{h}_{lab}_v001",
+"title": "Stress Ravel String Quartet in F, mvt 4, cello bars 261-266: measured tremolo (the score's slashes), expanded to 16ths ({h}, {sc} cello)",
+"piece": "Ravel String Quartet in F, mvt 4, cello bars 261-266: measured tremolo (the score's slashes), expanded to 16ths",
+"source": "OpenScore String Quartets (CC0): sq8482283_ravel.mxl, mvt 4, bars 261-266; tempo as the score reads (no tempo mark: 120 bpm quarter)",
+"notes": [
+{
+"b0": 0.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 0,
+"t0": 0.8,
+"t1": 1.05
+},
+{
+"b0": 0.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 1,
+"t0": 1.05,
+"t1": 1.3
+},
+{
+"b0": 1.0,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 2,
+"t0": 1.3,
+"t1": 1.55
+},
+{
+"b0": 1.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 3,
+"t0": 1.55,
+"t1": 1.8
+},
+{
+"b0": 2.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 4,
+"t0": 1.8,
+"t1": 2.05
+},
+{
+"b0": 2.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 5,
+"t0": 2.05,
+"t1": 2.3
+},
+{
+"b0": 3.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 6,
+"t0": 2.3,
+"t1": 2.55
+},
+{
+"b0": 3.5,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 7,
+"t0": 2.55,
+"t1": 2.8
+},
+{
+"b0": 4.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 8,
+"t0": 2.8,
+"t1": 3.05
+},
+{
+"b0": 4.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "261",
+"orig": 9,
+"t0": 3.05,
+"t1": 3.3
+},
+{
+"b0": 5.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 10,
+"t0": 3.3,
+"t1": 3.55
+},
+{
+"b0": 5.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 11,
+"t0": 3.55,
+"t1": 3.8
+},
+{
+"b0": 6.0,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 12,
+"t0": 3.8,
+"t1": 4.05
+},
+{
+"b0": 6.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 13,
+"t0": 4.05,
+"t1": 4.3
+},
+{
+"b0": 7.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 14,
+"t0": 4.3,
+"t1": 4.55
+},
+{
+"b0": 7.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 15,
+"t0": 4.55,
+"t1": 4.8
+},
+{
+"b0": 8.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 16,
+"t0": 4.8,
+"t1": 5.05
+},
+{
+"b0": 8.5,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 17,
+"t0": 5.05,
+"t1": 5.3
+},
+{
+"b0": 9.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 18,
+"t0": 5.3,
+"t1": 5.55
+},
+{
+"b0": 9.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "262",
+"orig": 19,
+"t0": 5.55,
+"t1": 5.8
+},
+{
+"b0": 10.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 20,
+"t0": 5.8,
+"t1": 6.05
+},
+{
+"b0": 10.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 21,
+"t0": 6.05,
+"t1": 6.3
+},
+{
+"b0": 11.0,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 22,
+"t0": 6.3,
+"t1": 6.55
+},
+{
+"b0": 11.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 23,
+"t0": 6.55,
+"t1": 6.8
+},
+{
+"b0": 12.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 24,
+"t0": 6.8,
+"t1": 7.05
+},
+{
+"b0": 12.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 25,
+"t0": 7.05,
+"t1": 7.3
+},
+{
+"b0": 13.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 26,
+"t0": 7.3,
+"t1": 7.55
+},
+{
+"b0": 13.5,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 27,
+"t0": 7.55,
+"t1": 7.8
+},
+{
+"b0": 14.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 28,
+"t0": 7.8,
+"t1": 8.05
+},
+{
+"b0": 14.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "263",
+"orig": 29,
+"t0": 8.05,
+"t1": 8.3
+},
+{
+"b0": 15.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 30,
+"t0": 8.3,
+"t1": 8.55
+},
+{
+"b0": 15.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 31,
+"t0": 8.55,
+"t1": 8.8
+},
+{
+"b0": 16.0,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 32,
+"t0": 8.8,
+"t1": 9.05
+},
+{
+"b0": 16.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 33,
+"t0": 9.05,
+"t1": 9.3
+},
+{
+"b0": 17.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 34,
+"t0": 9.3,
+"t1": 9.55
+},
+{
+"b0": 17.5,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 35,
+"t0": 9.55,
+"t1": 9.8
+},
+{
+"b0": 18.0,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 36,
+"t0": 9.8,
+"t1": 10.05
+},
+{
+"b0": 18.5,
+"midi": 41,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 37,
+"t0": 10.05,
+"t1": 10.3
+},
+{
+"b0": 19.0,
+"midi": 42,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 38,
+"t0": 10.3,
+"t1": 10.55
+},
+{
+"b0": 19.5,
+"midi": 44,
+"vel": 40,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "pp",
+"measure": "264",
+"orig": 39,
+"t0": 10.55,
+"t1": 10.8
+},
+{
+"b0": 20.0,
+"midi": 54,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "f",
+"measure": "265",
+"orig": 40,
+"t0": 10.8,
+"t1": 11.05
+},
+{
+"b0": 20.5,
+"midi": 56,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "265",
+"orig": 41,
+"t0": 11.05,
+"t1": 11.3
+},
+{
+"b0": 21.0,
+"midi": 53,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "265",
+"orig": 42,
+"t0": 11.3,
+"t1": 11.55
+},
+{
+"b0": 21.5,
+"midi": 54,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "265",
+"orig": 43,
+"t0": 11.55,
+"t1": 11.8
+},
+{
+"b0": 22.0,
+"midi": 56,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "265",
+"orig": 44,
+"t0": 11.8,
+"t1": 12.05
+},
+{
+"b0": 22.5,
+"midi": 54,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"accent",
+"tremolo"
+],
+"dyn": "f",
+"measure": "266",
+"orig": 45,
+"t0": 12.05,
+"t1": 12.3
+},
+{
+"b0": 23.0,
+"midi": 56,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "266",
+"orig": 46,
+"t0": 12.3,
+"t1": 12.55
+},
+{
+"b0": 23.5,
+"midi": 53,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "266",
+"orig": 47,
+"t0": 12.55,
+"t1": 12.8
+},
+{
+"b0": 24.0,
+"midi": 54,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "266",
+"orig": 48,
+"t0": 12.8,
+"t1": 13.05
+},
+{
+"b0": 24.5,
+"midi": 56,
+"vel": 92,
+"artic": "tremolo",
+"src": "xml",
+"slur": null,
+"slur_pos": null,
+"marks": [
+"tremolo"
+],
+"dyn": "f",
+"measure": "266",
+"orig": 49,
+"t0": 13.05,
+"t1": 13.3
+}
+],
+"lead": 0.8,
+"tail": 1.0,
+"vibrato": false,
+"regimes": [
+"tremolo"
+],
+"licence": "CC0 (OpenScore)",
+"planner": "bow",
+"bars": [
+{
+"label": "ravel_trem_m4_b261-266",
+"t0": 0.8,
+"t1": 13.3
+}
+]
+}

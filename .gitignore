@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.cache-test/
+web/node_modules/
+build/
+
+# The README preview's production files stay local (they load the private nelvids library and local paths):
+# the build scripts, the storyboard, the drafts, the menu-candidate stills, the work clips and the housekeeping ledger.
+# What the README shows (preview.gif, preview_v006_1080p.mp4, preview_poster.png, stills/) is published.
+tools/preview/
+docs/media/storyboard/
+docs/media/v006/
+docs/media/preview_draft_*
+docs/media/preview_v006_menu_*
+CLEANUP_LEDGER.md

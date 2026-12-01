@@ -1,0 +1,635 @@
+{
+ "schema": "strings-midi2motion/definitions/1",
+ "note": "frozen planner inputs live in sources/, scores in scores/",
+ "definitions": [
+  {
+   "id": "show_bow_right_3q_v002",
+   "kind": "showcase",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "showcase/show_bow_right_3q_v002.motion.json",
+   "title": "Bow showcase: fifteen bow techniques, one per bar (right-handed)",
+   "source": {
+    "spec": "sources/showcase/show_bow.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "Synthetic phrase, one bow technique per bar: 1 detache natural path, 2 swerve accent, 3 sforzando, 4 fortepiano, 5 spiccato, 6 sautille, 7 ricochet, 8 col legno battuto, 9 col legno tratto, 10 sul tasto, 11 sul ponticello, 12 contact drift soft to loud, 13 full bow natural path, 14 tremolo, 15 measured tremolo; first position, D and A strings."
+  },
+  {
+   "id": "show_bow_left_3q_v002",
+   "kind": "showcase",
+   "hand": "left",
+   "planner": "round 6 (build6)",
+   "motion": "showcase/show_bow_left_3q_v002.motion.json",
+   "title": "Bow showcase: fifteen bow techniques, one per bar (left-handed)",
+   "source": {
+    "spec": "sources/showcase/show_bow.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "Synthetic phrase, one bow technique per bar: 1 detache natural path, 2 swerve accent, 3 sforzando, 4 fortepiano, 5 spiccato, 6 sautille, 7 ricochet, 8 col legno battuto, 9 col legno tratto, 10 sul tasto, 11 sul ponticello, 12 contact drift soft to loud, 13 full bow natural path, 14 tremolo, 15 measured tremolo; first position, D and A strings."
+  },
+  {
+   "id": "show_hands_right_3q_v012",
+   "kind": "showcase",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "showcase/show_hands_right_3q_v012.motion.json",
+   "title": "Hands showcase: vibrato, pizzicato, ornaments, knocks (right-handed)",
+   "source": {
+    "spec": "sources/showcase/show_hands.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "Synthetic phrase, one technique per bar: 1 vibrato (soft, mid, loud espressivo), 2 pizzicato (index, p -> f; then two strings), 3 loud thumb pizzicato, 4 Bartok (snap) pizzicato, 5 knocks (fingertip: top plate, rim), 6 trill (+2, +1), 7 mordent, grace notes, 8 portamento (up two semitones, down one; the finger slides, the hand goes with it), 9 left-hand pizzicato, 10 arco -> pizz -> arco; first position, D and A strings."
+  },
+  {
+   "id": "show_hands_left_3q_v011",
+   "kind": "showcase",
+   "hand": "left",
+   "planner": "round 5 (hand_build; v012 regressed, see docs/limits.md)",
+   "motion": "showcase/show_hands_left_3q_v011.motion.json",
+   "title": "Hands showcase: vibrato, pizzicato, ornaments, knocks (left-handed)",
+   "source": {
+    "spec": "sources/showcase/show_hands.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "Synthetic phrase, one technique per bar: 1 vibrato (soft, mid, loud espressivo), 2 pizzicato (index, p -> f; then two strings), 3 loud thumb pizzicato, 4 Bartok (snap) pizzicato, 5 knocks (fingertip: top plate, rim), 6 trill (+2, +1), 7 mordent, grace notes, 8 portamento (up two semitones, down one; the finger slides, the hand goes with it), 9 left-hand pizzicato, 10 arco -> pizz -> arco; first position, D and A strings."
+  },
+  {
+   "id": "show_artic_right_3q_v001",
+   "kind": "showcase",
+   "hand": "right",
+   "planner": "round 4 (play3)",
+   "motion": "showcase/show_artic_right_3q_v001.motion.json",
+   "title": "Articulation showcase: detache, accent, martele, spiccato, sautille, staccato (right-handed)",
+   "source": {
+    "spec": "sources/showcase/show_artic.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "Synthetic phrase, one articulation per bar: 1 detache, 2 accent (detache, accented), 3 martele, 4 spiccato, 5 sautille, 6 legato + vibrato, 7 staccato; first position, D and A strings, 100 bpm quarter."
+  },
+  {
+   "id": "show_artic_left_3q_v001",
+   "kind": "showcase",
+   "hand": "left",
+   "planner": "round 4 (play3)",
+   "motion": "showcase/show_artic_left_3q_v001.motion.json",
+   "title": "Articulation showcase: detache, accent, martele, spiccato, sautille, staccato (left-handed)",
+   "source": {
+    "spec": "sources/showcase/show_artic.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "Synthetic phrase, one articulation per bar: 1 detache, 2 accent (detache, accented), 3 martele, 4 spiccato, 5 sautille, 6 legato + vibrato, 7 staccato; first position, D and A strings, 100 bpm quarter."
+  },
+  {
+   "id": "ex_legato_tchaik_right_3q_v002",
+   "kind": "excerpt",
+   "hand": "right",
+   "planner": "round 4 (play3)",
+   "motion": "excerpt/ex_legato_tchaik_right_3q_v002.motion.json",
+   "title": "Excerpt, legato: Tchaikovsky Quartet No. 1, mvt 2 (right-handed)",
+   "source": {
+    "score": "scores/sq11738245_tchaikovsky1.mxl",
+    "spec": "sources/excerpt/ex_legato_tchaik.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 2,
+    "bars": [
+     5,
+     12
+    ],
+    "bpm": 60
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Tchaikovsky, String Quartet No. 1 in D, Op. 11",
+   "notes": "Excerpt legato: Tchaikovsky String Quartet No. 1, mvt 2 (Andante cantabile), cello bars 5-12. The score has no tempo mark, so the excerpt is played at 60 bpm. Cello part only, one line."
+  },
+  {
+   "id": "ex_legato_tchaik_left_3q_v002",
+   "kind": "excerpt",
+   "hand": "left",
+   "planner": "round 4 (play3)",
+   "motion": "excerpt/ex_legato_tchaik_left_3q_v002.motion.json",
+   "title": "Excerpt, legato: Tchaikovsky Quartet No. 1, mvt 2 (left-handed)",
+   "source": {
+    "score": "scores/sq11738245_tchaikovsky1.mxl",
+    "spec": "sources/excerpt/ex_legato_tchaik.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 2,
+    "bars": [
+     5,
+     12
+    ],
+    "bpm": 60
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Tchaikovsky, String Quartet No. 1 in D, Op. 11",
+   "notes": "Excerpt legato: Tchaikovsky String Quartet No. 1, mvt 2 (Andante cantabile), cello bars 5-12. The score has no tempo mark, so the excerpt is played at 60 bpm. Cello part only, one line."
+  },
+  {
+   "id": "ex_stac_tchaik_right_3q_v001",
+   "kind": "excerpt",
+   "hand": "right",
+   "planner": "round 3 (play2)",
+   "motion": "excerpt/ex_stac_tchaik_right_3q_v001.motion.json",
+   "title": "Excerpt, staccato and accent: Tchaikovsky Quartet No. 1, mvt 4 (right-handed)",
+   "source": {
+    "score": "scores/sq11738245_tchaikovsky1.mxl",
+    "spec": "sources/excerpt/ex_stac_tchaik.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 4,
+    "bars": [
+     337,
+     344
+    ],
+    "bpm": 100
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Tchaikovsky, String Quartet No. 1 in D, Op. 11",
+   "notes": "Excerpt staccato+accent: Tchaikovsky String Quartet No. 1, mvt 4, cello bars 337-344. The score has no tempo mark, so the excerpt is played at 100 bpm. Cello part only, one line."
+  },
+  {
+   "id": "ex_trem_ravel_right_3q_v002",
+   "kind": "excerpt",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "excerpt/ex_trem_ravel_right_3q_v002.motion.json",
+   "title": "Excerpt, measured tremolo: Ravel Quartet, mvt 1 (right-handed)",
+   "source": {
+    "score": "scores/sq8482283_ravel.mxl",
+    "spec": "sources/excerpt/ex_trem_ravel.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 1,
+    "bars": [
+     43,
+     44
+    ],
+    "bpm": 120
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Ravel, String Quartet in F",
+   "notes": "Excerpt: Ravel String Quartet in F, mvt 1, cello bars 43-44. The score has no tempo mark, so the excerpt is played at 120 bpm. Cello part only, one line."
+  },
+  {
+   "id": "ex_trem_ravel_left_3q_v002",
+   "kind": "excerpt",
+   "hand": "left",
+   "planner": "round 6 (build6)",
+   "motion": "excerpt/ex_trem_ravel_left_3q_v002.motion.json",
+   "title": "Excerpt, measured tremolo: Ravel Quartet, mvt 1 (left-handed)",
+   "source": {
+    "score": "scores/sq8482283_ravel.mxl",
+    "spec": "sources/excerpt/ex_trem_ravel.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 1,
+    "bars": [
+     43,
+     44
+    ],
+    "bpm": 120
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Ravel, String Quartet in F",
+   "notes": "Excerpt: Ravel String Quartet in F, mvt 1, cello bars 43-44. The score has no tempo mark, so the excerpt is played at 120 bpm. Cello part only, one line."
+  },
+  {
+   "id": "ex_trem_borodin_right_3q_v002",
+   "kind": "excerpt",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "excerpt/ex_trem_borodin_right_3q_v002.motion.json",
+   "title": "Excerpt, tremolo: Borodin Quartet No. 2, mvt 3 (right-handed)",
+   "source": {
+    "score": "scores/sq10675759_borodin2.mxl",
+    "spec": "sources/excerpt/ex_trem_borodin.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 3,
+    "bars": [
+     75,
+     80
+    ],
+    "bpm": 120
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Borodin, String Quartet No. 2 in D",
+   "notes": "Excerpt: Borodin String Quartet No. 2, mvt 3, cello bars 75-80. The score has no tempo mark, so the excerpt is played at 120 bpm. Cello part only, one line."
+  },
+  {
+   "id": "ex_trem_borodin_left_3q_v002",
+   "kind": "excerpt",
+   "hand": "left",
+   "planner": "round 6 (build6)",
+   "motion": "excerpt/ex_trem_borodin_left_3q_v002.motion.json",
+   "title": "Excerpt, tremolo: Borodin Quartet No. 2, mvt 3 (left-handed)",
+   "source": {
+    "score": "scores/sq10675759_borodin2.mxl",
+    "spec": "sources/excerpt/ex_trem_borodin.spec.json",
+    "rebuilds_from_score": false,
+    "mvt": 3,
+    "bars": [
+     75,
+     80
+    ],
+    "bpm": 120
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Borodin, String Quartet No. 2 in D",
+   "notes": "Excerpt: Borodin String Quartet No. 2, mvt 3, cello bars 75-80. The score has no tempo mark, so the excerpt is played at 120 bpm. Cello part only, one line."
+  },
+  {
+   "id": "play_right_3q_v002",
+   "kind": "scale",
+   "hand": "right",
+   "planner": "round 3 (play2)",
+   "motion": "scale/play_right_3q_v002.motion.json",
+   "title": "D major scale, one note per bow (right-handed)",
+   "source": {
+    "spec": "sources/showcase/play_scale.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "D major scale D3-D4-D3, 15 quarter notes at 60 bpm, one note per bow, detache, first position."
+  },
+  {
+   "id": "play_left_3q_v002",
+   "kind": "scale",
+   "hand": "left",
+   "planner": "round 3 (play2)",
+   "motion": "scale/play_left_3q_v002.motion.json",
+   "title": "D major scale, one note per bow (left-handed)",
+   "source": {
+    "spec": "sources/showcase/play_scale.spec.json",
+    "rebuilds_from_score": false
+   },
+   "licence": "GPL-3.0-or-later",
+   "credit": "Written for this project (GPL-3.0-or-later)",
+   "notes": "D major scale D3-D4-D3, 15 quarter notes at 60 bpm, one note per bow, detache, first position."
+  },
+  {
+   "id": "stress_ravel_pizz_m2_b111-116_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_ravel_pizz_m2_b111-116_right_3q_v002.motion.json",
+   "title": "Stress window: Ravel String Quartet in F, mvt 2 (Assez vif), cello bars 111-116: arco phrase, then the pizzicato arpeggio (right-handed)",
+   "source": {
+    "score": "scores/sq8482283_ravel.mxl",
+    "spec": "sources/stress/ravel_pizz_m2_b111-116.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 2,
+    "bars": [
+     111,
+     116
+    ]
+   },
+   "played": {
+    "notes": 15,
+    "played": 6
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Ravel, String Quartet in F",
+   "notes": "Stress window, not a showpiece: Ravel String Quartet in F, mvt 2 (Assez vif), cello bars 111-116: arco phrase, then the pizzicato arpeggio. 6 of 15 notes played (40 %); cut: 2 out of position, 4 reach, 3 arco-pizz switch too fast. Regimes: pizzicato, arco-pizz switches."
+  },
+  {
+   "id": "stress_debussy_pizz_m2_b144-149_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_debussy_pizz_m2_b144-149_right_3q_v002.motion.json",
+   "title": "Stress window: Debussy String Quartet in G minor, mvt 2 (scherzo), cello bars 144-149: staccato arco, then pizzicato chords up to F4 (right-handed)",
+   "source": {
+    "score": "scores/sq8661306_debussy.mxl",
+    "spec": "sources/stress/debussy_pizz_m2_b144-149.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 2,
+    "bars": [
+     144,
+     149
+    ]
+   },
+   "played": {
+    "notes": 52,
+    "played": 20
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Debussy, String Quartet in G minor, Op. 10",
+   "notes": "Stress window, not a showpiece: Debussy String Quartet in G minor, mvt 2 (scherzo), cello bars 144-149: staccato arco, then pizzicato chords up to F4. 20 of 52 notes played (38 %); cut: 16 chord members (the solver plays one line), 9 finger speed, 2 arco-pizz switch too fast, 5 out of position. Regimes: pizzicato, double stops, arco-pizz switches."
+  },
+  {
+   "id": "stress_tchaik_fast_m4_b224-229_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_tchaik_fast_m4_b224-229_right_3q_v002.motion.json",
+   "title": "Stress window: Tchaikovsky String Quartet No. 1, mvt 4 (finale), cello bars 224-229: running 16ths (right-handed)",
+   "source": {
+    "score": "scores/sq11738245_tchaikovsky1.mxl",
+    "spec": "sources/stress/tchaik_fast_m4_b224-229.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 4,
+    "bars": [
+     224,
+     229
+    ]
+   },
+   "played": {
+    "notes": 48,
+    "played": 32
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Tchaikovsky, String Quartet No. 1 in D, Op. 11",
+   "notes": "Stress window, not a showpiece: Tchaikovsky String Quartet No. 1, mvt 4 (finale), cello bars 224-229: running 16ths. 32 of 48 notes played (67 %); cut: 5 out of position, 11 finger speed. Regimes: fast runs."
+  },
+  {
+   "id": "stress_borodin_leaps_m2_b51-56_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_borodin_leaps_m2_b51-56_right_3q_v002.motion.json",
+   "title": "Stress window: Borodin String Quartet No. 2, mvt 2 (scherzo), cello bars 51-56: octave and larger leaps (mean 11 semitones) (right-handed)",
+   "source": {
+    "score": "scores/sq10675759_borodin2.mxl",
+    "spec": "sources/stress/borodin_leaps_m2_b51-56.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 2,
+    "bars": [
+     51,
+     56
+    ]
+   },
+   "played": {
+    "notes": 36,
+    "played": 30
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Borodin, String Quartet No. 2 in D",
+   "notes": "Stress window, not a showpiece: Borodin String Quartet No. 2, mvt 2 (scherzo), cello bars 51-56: octave and larger leaps (mean 11 semitones). 30 of 36 notes played (83 %); cut: 6 out of position. Regimes: shifts and leaps."
+  },
+  {
+   "id": "stress_borodin_notturno_m3_b1-6_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_borodin_notturno_m3_b1-6_right_3q_v002.motion.json",
+   "title": "Stress window: Borodin String Quartet No. 2, mvt 3 (Notturno), cello bars 1-6: the solo cantabile, A3-A4 (right-handed)",
+   "source": {
+    "score": "scores/sq10675759_borodin2.mxl",
+    "spec": "sources/stress/borodin_notturno_m3_b1-6.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 3,
+    "bars": [
+     1,
+     6
+    ]
+   },
+   "played": {
+    "notes": 20,
+    "played": 5
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Borodin, String Quartet No. 2 in D",
+   "notes": "Stress window, not a showpiece: Borodin String Quartet No. 2, mvt 3 (Notturno), cello bars 1-6: the solo cantabile, A3-A4. 5 of 20 notes played (25 %); cut: 1 second voice (one line is played), 12 out of position, 2 finger speed. Regimes: slow cantabile + vibrato, high positions."
+  },
+  {
+   "id": "stress_ravel_trem_m4_b261-266_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_ravel_trem_m4_b261-266_right_3q_v002.motion.json",
+   "title": "Stress window: Ravel String Quartet in F, mvt 4, cello bars 261-266: measured tremolo (the score's slashes), expanded to 16ths (right-handed)",
+   "source": {
+    "score": "scores/sq8482283_ravel.mxl",
+    "spec": "sources/stress/ravel_trem_m4_b261-266.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 4,
+    "bars": [
+     261,
+     266
+    ],
+    "vibrato": false
+   },
+   "played": {
+    "notes": 50,
+    "played": 14
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Ravel, String Quartet in F",
+   "notes": "Stress window, not a showpiece: Ravel String Quartet in F, mvt 4, cello bars 261-266: measured tremolo (the score's slashes), expanded to 16ths. 14 of 50 notes played (28 %); cut: 20 out of position, 16 finger speed. Regimes: tremolo."
+  },
+  {
+   "id": "stress_debussy_mixed_m2_b155-160_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_debussy_mixed_m2_b155-160_right_3q_v002.motion.json",
+   "title": "Stress window: Debussy String Quartet in G minor, mvt 2, cello bars 155-160: 7 articulations (pizz, staccato, accent, legato, tenuto ...) (right-handed)",
+   "source": {
+    "score": "scores/sq8661306_debussy.mxl",
+    "spec": "sources/stress/debussy_mixed_m2_b155-160.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 2,
+    "bars": [
+     155,
+     160
+    ]
+   },
+   "played": {
+    "notes": 35,
+    "played": 19
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Debussy, String Quartet in G minor, Op. 10",
+   "notes": "Stress window, not a showpiece: Debussy String Quartet in G minor, mvt 2, cello bars 155-160: 7 articulations (pizz, staccato, accent, legato, tenuto ...). 19 of 35 notes played (54 %); cut: 2 chord members (the solver plays one line), 3 second voice (one line is played), 4 finger speed, 6 out of position. 1 played note failed a check. Regimes: mixed articulations, arco-pizz switches."
+  },
+  {
+   "id": "stress_tchaik_chords_m1_b94-99_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_tchaik_chords_m1_b94-99_right_3q_v002.motion.json",
+   "title": "Stress window: Tchaikovsky String Quartet No. 1, mvt 1, cello bars 94-99: two- and three-note chords (72 % of the notes) (right-handed)",
+   "source": {
+    "score": "scores/sq11738245_tchaikovsky1.mxl",
+    "spec": "sources/stress/tchaik_chords_m1_b94-99.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 1,
+    "bars": [
+     94,
+     99
+    ]
+   },
+   "played": {
+    "notes": 61,
+    "played": 4
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Tchaikovsky, String Quartet No. 1 in D, Op. 11",
+   "notes": "Stress window, not a showpiece: Tchaikovsky String Quartet No. 1, mvt 1, cello bars 94-99: two- and three-note chords (72 % of the notes). 4 of 61 notes played (7 %); cut: 44 chord members (the solver plays one line), 10 second voice (one line is played), 2 out of position, 1 finger speed. Regimes: double stops."
+  },
+  {
+   "id": "stress_bach1_prelude_b1-6_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_bach1_prelude_b1-6_right_3q_v002.motion.json",
+   "title": "Stress window: Bach Cello Suite 1 in G (BWV 1007), Prelude, bars 1-6: string-crossing arpeggios (right-handed)",
+   "source": {
+    "score": "scores/bwv1007-1.mid",
+    "spec": "sources/stress/bach1_prelude_b1-6.spec.json",
+    "rebuilds_from_score": true,
+    "track": 1,
+    "bars": [
+     1,
+     6
+    ],
+    "bpb": 4
+   },
+   "played": {
+    "notes": 89,
+    "played": 80
+   },
+   "licence": "Public domain",
+   "credit": "Mutopia Project (mutopiaproject.org), public domain \u00b7 J. S. Bach, Cello Suite No. 1 in G, BWV 1007, Prelude (Mutopia id 517, Schirmer 1916 edition)",
+   "notes": "Stress window, not a showpiece: Bach Cello Suite 1 in G (BWV 1007), Prelude, bars 1-6: string-crossing arpeggios. 80 of 89 notes played (90 %); cut: 2 chord members (the solver plays one line), 7 finger speed. Regimes: string crossings / arpeggios."
+  },
+  {
+   "id": "stress_bach3_prelude_b5-10_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_bach3_prelude_b5-10_right_3q_v002.motion.json",
+   "title": "Stress window: Bach Cello Suite 3 in C (BWV 1009), Prelude, bars 5-10: runs into the upper register (to F5) (right-handed)",
+   "source": {
+    "score": "scores/cellosuite3-1.mid",
+    "spec": "sources/stress/bach3_prelude_b5-10.spec.json",
+    "rebuilds_from_score": true,
+    "track": 1,
+    "bars": [
+     5,
+     10
+    ],
+    "bpb": 4
+   },
+   "played": {
+    "notes": 128,
+    "played": 76
+   },
+   "licence": "Public domain",
+   "credit": "Mutopia Project (mutopiaproject.org), public domain \u00b7 J. S. Bach, Cello Suite No. 3 in C, BWV 1009, Prelude (Mutopia id 890, Bach-Gesellschaft edition)",
+   "notes": "Stress window, not a showpiece: Bach Cello Suite 3 in C (BWV 1009), Prelude, bars 5-10: runs into the upper register (to F5). 76 of 128 notes played (59 %); cut: 11 chord members (the solver plays one line), 8 second voice (one line is played), 23 finger speed, 10 out of position. Regimes: fast runs, string crossings / arpeggios."
+  },
+  {
+   "id": "stress_bach6_prelude_b20-25_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_bach6_prelude_b20-25_right_3q_v002.motion.json",
+   "title": "Stress window: Bach Cello Suite 6 in D (BWV 1012), Prelude, bars 20-25: A3-E5 (written for a five-string cello) (right-handed)",
+   "source": {
+    "score": "scores/bwv-1012-1.mid",
+    "spec": "sources/stress/bach6_prelude_b20-25.spec.json",
+    "rebuilds_from_score": true,
+    "track": 1,
+    "bars": [
+     20,
+     25
+    ],
+    "bpb": 6
+   },
+   "played": {
+    "notes": 72,
+    "played": 1
+   },
+   "licence": "CC BY-SA 3.0",
+   "credit": "Typeset by Hajo Dezelski for the Mutopia Project (mutopiaproject.org), CC BY-SA 3.0: this preset and its motion file are CC BY-SA 3.0 \u00b7 J. S. Bach, Cello Suite No. 6 in D, BWV 1012, Prelude (Mutopia-2008/07/30-1494, Bach-Gesellschaft Edition 1879, Band 27)",
+   "notes": "Stress window, not a showpiece: Bach Cello Suite 6 in D (BWV 1012), Prelude, bars 20-25: A3-E5 (written for a five-string cello). 1 of 72 notes played (1 %); cut: 71 out of position. Regimes: high positions, thumb position."
+  },
+  {
+   "id": "stress_haydn_cadenza_b6-10_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_haydn_cadenza_b6-10_right_3q_v002.motion.json",
+   "title": "Stress window: Brey, cadenza for the Haydn Cello Concerto in D, bars 6-10: runs from C2 to B5 (right-handed)",
+   "source": {
+    "score": "scores/cadenza.mid",
+    "spec": "sources/stress/haydn_cadenza_b6-10.spec.json",
+    "rebuilds_from_score": true,
+    "track": 1,
+    "bars": [
+     6,
+     10
+    ],
+    "bpb": 4
+   },
+   "played": {
+    "notes": 116,
+    "played": 32
+   },
+   "licence": "Public domain",
+   "credit": "Mutopia Project (mutopiaproject.org), public domain \u00b7 C. Brey, cadenza for Haydn's Cello Concerto in D, 1st movement (Mutopia id 231)",
+   "notes": "Stress window, not a showpiece: Brey, cadenza for the Haydn Cello Concerto in D, bars 6-10: runs from C2 to B5. 32 of 116 notes played (28 %); cut: 9 chord members (the solver plays one line), 1 second voice (one line is played), 61 out of position, 13 finger speed. Regimes: fast runs, high positions, shifts and leaps."
+  },
+  {
+   "id": "stress_probe_ravel_allpizz_m2_b38-43_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_probe_ravel_allpizz_m2_b38-43_right_3q_v002.motion.json",
+   "title": "Stress window: PROBE Ravel String Quartet in F, mvt 2, cello bars 38-43: 36 pizzicato notes, no arco note (right-handed)",
+   "source": {
+    "score": "scores/sq8482283_ravel.mxl",
+    "spec": "sources/stress/probe_ravel_allpizz_m2_b38-43.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 2,
+    "bars": [
+     38,
+     43
+    ]
+   },
+   "played": {
+    "notes": 36,
+    "played": 29
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Ravel, String Quartet in F",
+   "notes": "Stress window, not a showpiece: PROBE Ravel String Quartet in F, mvt 2, cello bars 38-43: 36 pizzicato notes, no arco note. 29 of 36 notes played (81 %); cut: 2 reach, 5 out of position. Regimes: pizzicato (probe)."
+  },
+  {
+   "id": "stress_probe_debussy_allpizz_m2_b148-153_right_3q_v002",
+   "kind": "stress",
+   "hand": "right",
+   "planner": "round 6 (build6)",
+   "motion": "stress/stress_probe_debussy_allpizz_m2_b148-153_right_3q_v002.motion.json",
+   "title": "Stress window: PROBE Debussy String Quartet in G minor, mvt 2, cello bars 148-153: pizzicato chords, no arco note (right-handed)",
+   "source": {
+    "score": "scores/sq8661306_debussy.mxl",
+    "spec": "sources/stress/probe_debussy_allpizz_m2_b148-153.spec.json",
+    "rebuilds_from_score": true,
+    "mvt": 2,
+    "bars": [
+     148,
+     153
+    ]
+   },
+   "played": {
+    "notes": 75,
+    "played": 25
+   },
+   "licence": "CC0",
+   "credit": "OpenScore String Quartets project (musescore.com/openscore-quartets), CC0 \u00b7 Debussy, String Quartet in G minor, Op. 10",
+   "notes": "Stress window, not a showpiece: PROBE Debussy String Quartet in G minor, mvt 2, cello bars 148-153: pizzicato chords, no arco note. 25 of 75 notes played (33 %); cut: 38 chord members (the solver plays one line), 7 out of position, 5 finger speed. Regimes: pizzicato (probe)."
+  }
+ ]
+}

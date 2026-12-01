@@ -1,0 +1,354 @@
+{
+ "2_2": {
+  "x": [
+   0.019907094113682865,
+   0.004424351358806295,
+   -0.08592071506081517,
+   2.0774717637957423,
+   0.47995769441020986,
+   0.6271148578714645
+  ],
+  "cost": 55.651030437383895,
+  "miss": {
+   "thumb": 0.96,
+   "index": 0.0,
+   "middle": 1.3,
+   "ring": 0.0,
+   "pinky": 1.55
+  },
+  "arm_ratio": 0.42,
+  "arm_elbow": 130.57,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -9,
+   "forearm_body_mm": 6.8,
+   "hand_fb_mm": 14.4,
+   "hand_neck_mm": 11.9
+  },
+  "clear_v1": {
+   "dphi": -9,
+   "forearm_body_mm": 6.3,
+   "hand_fb_mm": 12.9,
+   "hand_neck_mm": 10.6
+  },
+  "miss_v1": {
+   "thumb": 1.45,
+   "index": 0.0,
+   "middle": 0.0,
+   "ring": 0.0,
+   "pinky": 3.49
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -47.647,
+  "ellipse": 0.774
+ },
+ "2_1": {
+  "x": [
+   0.04089224726830472,
+   -0.00287571782033178,
+   -0.08817099129658923,
+   1.481736907606476,
+   0.8367130654725019,
+   1.1139324404534676
+  ],
+  "cost": 105.2156621692465,
+  "miss": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 1.4,
+   "ring": 0.7,
+   "pinky": 1.5
+  },
+  "arm_ratio": 0.416,
+  "arm_elbow": 130.986,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -9,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 6.5,
+   "hand_neck_mm": 0.2
+  },
+  "clear_v1": {
+   "dphi": -3,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 13.0,
+   "hand_neck_mm": 10.2
+  },
+  "miss_v1": {
+   "thumb": 2.34,
+   "index": 1.45,
+   "middle": 1.7,
+   "ring": 0.0,
+   "pinky": 5.85
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -26.426,
+  "ellipse": 0.591
+ },
+ "3_2": {
+  "x": [
+   0.05250750769829772,
+   -0.0021037812747004003,
+   -0.08808494275803858,
+   1.456744577773459,
+   0.8038330160864438,
+   1.1566309891800577
+  ],
+  "cost": 101.50522161226927,
+  "miss": {
+   "thumb": 2.63,
+   "index": 0.0,
+   "middle": 0.0,
+   "ring": 0.77,
+   "pinky": 1.46
+  },
+  "arm_ratio": 0.437,
+  "arm_elbow": 128.394,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -15,
+   "forearm_body_mm": 5.5,
+   "hand_fb_mm": 8.2,
+   "hand_neck_mm": 0.8
+  },
+  "clear_v1": {
+   "dphi": -15,
+   "forearm_body_mm": 7.2,
+   "hand_fb_mm": 7.6,
+   "hand_neck_mm": 1.5
+  },
+  "miss_v1": {
+   "thumb": 2.51,
+   "index": 0.0,
+   "middle": 0.0,
+   "ring": 0.0,
+   "pinky": 2.38
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -23.441,
+  "ellipse": 0.568
+ },
+ "3_1": {
+  "x": [
+   0.048816582843286827,
+   -0.005887095001130759,
+   -0.08895360859515214,
+   1.444077572595301,
+   0.7996662466311127,
+   1.1195169749747977
+  ],
+  "cost": 130.05743484385317,
+  "miss": {
+   "thumb": 2.41,
+   "index": 0.0,
+   "middle": 0.76,
+   "ring": 1.33,
+   "pinky": 1.49
+  },
+  "arm_ratio": 0.418,
+  "arm_elbow": 130.805,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -9,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 9.8,
+   "hand_neck_mm": 3.1
+  },
+  "clear_v1": {
+   "dphi": -6,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 9.8,
+   "hand_neck_mm": 2.4
+  },
+  "miss_v1": {
+   "thumb": 2.64,
+   "index": 0.0,
+   "middle": 0.0,
+   "ring": 0.0,
+   "pinky": 3.14
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -26.869,
+  "ellipse": 0.624
+ },
+ "1_2": {
+  "x": [
+   0.013820505681291636,
+   0.009989733898942763,
+   -0.08545961161557873,
+   2.1072246083841946,
+   0.5833597621244048,
+   0.6447694494355334
+  ],
+  "cost": 28.87358876425124,
+  "miss": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 1.43,
+   "ring": 0.0,
+   "pinky": 1.59
+  },
+  "arm_ratio": 0.413,
+  "arm_elbow": 131.437,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -9,
+   "forearm_body_mm": 4.8,
+   "hand_fb_mm": 8.0,
+   "hand_neck_mm": 6.6
+  },
+  "clear_v1": {
+   "dphi": -12,
+   "forearm_body_mm": 8.5,
+   "hand_fb_mm": 7.3,
+   "hand_neck_mm": 6.1
+  },
+  "miss_v1": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 0.03,
+   "ring": 0.0,
+   "pinky": 3.09
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -45.097,
+  "ellipse": 0.702
+ },
+ "1_1": {
+  "x": [
+   0.01639653795015402,
+   0.0015775471397288209,
+   -0.09170847536967303,
+   1.7680242498921261,
+   0.8398357765508686,
+   0.8651110311114893
+  ],
+  "cost": 86.53138120693764,
+  "miss": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 1.46,
+   "ring": 0.0,
+   "pinky": 1.59
+  },
+  "arm_ratio": 0.403,
+  "arm_elbow": 132.71,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -12,
+   "forearm_body_mm": 2.1,
+   "hand_fb_mm": 6.8,
+   "hand_neck_mm": 3.9
+  },
+  "clear_v1": {
+   "dphi": -3,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 7.3,
+   "hand_neck_mm": 5.2
+  },
+  "miss_v1": {
+   "thumb": 0.0,
+   "index": 1.59,
+   "middle": 2.09,
+   "ring": 0.0,
+   "pinky": 5.36
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -33.164,
+  "ellipse": 0.521
+ },
+ "0_2": {
+  "x": [
+   0.010111570266145547,
+   0.013161560762310323,
+   -0.08514790778415539,
+   2.1169800835823267,
+   0.6524498139102644,
+   0.6646967013385423
+  ],
+  "cost": 28.229826149394334,
+  "miss": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 1.44,
+   "ring": 0.0,
+   "pinky": 1.62
+  },
+  "arm_ratio": 0.41,
+  "arm_elbow": 131.804,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -12,
+   "forearm_body_mm": 5.9,
+   "hand_fb_mm": 0.5,
+   "hand_neck_mm": 0.0
+  },
+  "clear_v1": {
+   "dphi": -12,
+   "forearm_body_mm": 5.6,
+   "hand_fb_mm": 0.3,
+   "hand_neck_mm": 0.0
+  },
+  "miss_v1": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 1.01,
+   "ring": 0.0,
+   "pinky": 3.28
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -44.016,
+  "ellipse": 0.663
+ },
+ "0_1": {
+  "x": [
+   0.013905677094624215,
+   0.004412140795011657,
+   -0.09131857863873274,
+   1.7754310121786556,
+   0.871952652362826,
+   0.8911849023690603
+  ],
+  "cost": 87.54154028523558,
+  "miss": {
+   "thumb": 0.0,
+   "index": 0.0,
+   "middle": 1.51,
+   "ring": 0.0,
+   "pinky": 1.66
+  },
+  "arm_ratio": 0.401,
+  "arm_elbow": 132.885,
+  "from_": "v1+pinky",
+  "clear_new": {
+   "dphi": -12,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 0.0,
+   "hand_neck_mm": 0.0
+  },
+  "clear_v1": {
+   "dphi": -3,
+   "forearm_body_mm": 0.0,
+   "hand_fb_mm": 0.2,
+   "hand_neck_mm": 0.0
+  },
+  "miss_v1": {
+   "thumb": 0.0,
+   "index": 1.72,
+   "middle": 2.51,
+   "ring": 0.0,
+   "pinky": 5.53
+  },
+  "pen_fb": 0.0,
+  "ff": 0.0,
+  "pron": -32.97,
+  "ellipse": 0.521
+ }
+}

@@ -41,7 +41,7 @@ The page runs from the built app in `web/dist/` (checked in: no Node needed). To
 | `strings-midi2motion serve [--port 8827]` | serves the built page (`web/dist/`) and its data (`web/public/`) on `127.0.0.1` only. |
 | `strings-midi2motion presets list` · `presets build [--only ID ...] [--out DIR] [--jobs 2]` | lists the bundled presets; re-solves the ones the packaged solver can reproduce from their frozen note lists (`presets/sources/`). |
 
-The solver plays **one line**: for chords it takes the top note and for overlapping voices the higher one, and says how many notes it left out. A window longer than 90 s needs `--long`; solve in windows of a few bars, as the research did. On a shared machine run it under a cap and at low priority, and no more than two at once:
+The solver plays **one line**: for chords it takes the top note (or, with `--chords roll`, plays them as broken chords in one bow) and for overlapping voices the higher one, and says how many notes it left out. A window longer than 90 s needs `--long`; solve in windows of a few bars, as the research did. On a shared machine run it under a cap and at low priority, and no more than two at once:
 
 ```bash
 systemd-run --user --scope -q -p MemoryMax=4G nice -n 10 strings-midi2motion solve ... 

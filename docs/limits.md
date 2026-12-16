@@ -38,6 +38,22 @@ Two of the 14 windows were cut from the author's private files and are not shipp
 
 By regime: first-position single lines play best (Bach Suite 1 prelude 80 of 89 notes; Borodin leaps 30 of 36); the finale's running sixteenths lose 11 of 48 to finger speed; the Bach Suite 6 prelude, written for a five-string cello above first position, plays 1 of 72 and is in the set to show exactly that.
 
+## Round 7 (draft): ideas from OpenPiano
+
+Three changes after [OpenPiano](https://github.com/qiao/openpiano) (MIT; ideas ported, no code copied), measured on the same 14 stress windows as above (the shipped note lists, solved before and after on one machine):
+
+| | round 6 | round 7 |
+|---|---|---|
+| notes played | 374 of 946 | **409 of 946** |
+| finger-speed cuts | 91 | 56 |
+| stops whose fingertip slides over 3 mm while the note sounds | 78 of 268 | 54 of 303 |
+| windows over the finger-continuity limit (5 degrees) | 6 | 5 |
+
+- **Open strings hold the hand** (`B6_OPEN_HOLD`, on): an open string keeps the stopping hand in the frame of the stop before it instead of moving it to the open string's own frame, so the hand travels on toward the next stop while the open string sounds. All of the gain above is this change (Bach Suite 3 76 to 88, Debussy pizzicato 20 to 29, Haydn 32 to 37, Bach Suite 1 80 to 85). What got worse: the Debussy mixed window's worst sliding stop is 34.0 mm (was 29.9), one Debussy pizzicato stop now slides 6.4 mm, and finger continuity in Bach Suite 1 and Haydn is 7.2 and 7.7 degrees (6.4 and 6.9; both already over the limit). The slow parity tests (`show_bow`, `tchaik_fast`) differ by design and pass with `B6_OPEN_HOLD=0`; their presets are not rebuilt.
+- **Time-aware fingering** (`B6_TIMED=1`, off): the fingering Viterbi pays for a shift or a string crossing that has less time than it needs (`play3.time_cost`, after OpenPiano's reach-in-time test). It changed one window by one note, because in first position the shifts are forced by the pitches, so it is opt-in. The finale's finger-speed cuts come from the posture banks: the half-position frames are a hand turned about 40 degrees from first position, so a 16th-note shift swings the finger joints past the cap. A re-solve of the half-position posture for continuity left the little finger 5.7 mm short, so the fix is extended-position frames, not a cost.
+- **Broken chords** (`solve --chords roll`, off): a chord's distinct lower members sound for 0.1 s each, lowest first, slurred into the top note's bow. Tchaikovsky's chord window read from the score plays 7 of 12 notes rolled against 4 of 7 top-only. The shipped stress specs are unchanged.
+- **Tried and dropped**: holding a stopped finger on its own stop with a Gaussian-smoothed hand path (OpenPiano's wrist smoothing) cut the sliding stops but played fewer notes than the open-string hold alone (Bach Suite 3 82 against 88, Haydn 33 against 37) and raised finger continuity to 11.9 degrees in the Debussy mixed window. A filtered resample before export was not tried: it would soften the articulations.
+
 ## Known limits
 
 - **Nothing above first position.** The model reaches 0 to 5 semitones above each open string (C2 to D4 with the frames in use). Higher frames sink the stopping forearm into the cello's upper bout (31 mm at the fourth-position frame, 56 mm at the sixth, at every elbow swivel that does not clamp the wrist). This is the biggest single loss: 238 notes of 946. Thumb position and harmonics are not built.

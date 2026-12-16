@@ -45,8 +45,13 @@ def window_beats(ns, b0, b1):
     return [n for n in ns if b0 - 1e-6 <= n["b0"] < b1 - 1e-6], (b0, b1)
 
 
-def to_spec(w, rng, name, key_piece, title, piece, source, lead=0.8, tail=1.0, vibrato=True, expand_measured=True):
+ROLL_S = 0.10                                       # chords="roll": each lower chord member sounds this long (at most a quarter of the chord's length shared out), the top note follows in the same bow
+
+
+def to_spec(w, rng, name, key_piece, title, piece, source, lead=0.8, tail=1.0, vibrato=True, expand_measured=True, chords="top"):
     """planner spec from window notes: one voice (the top note per onset; a note that starts inside a longer one and overlaps it by > 40 % of its own length is a second voice: the lower of the two goes), times rebased to `lead`.
+    chords="roll" plays a chord as a broken chord (round 7, after OpenPiano's idea of splitting what one hand cannot hold at once): its distinct lower members, lowest first, each for ROLL_S,
+    slurred into the top note's bow, which then sounds to the end of the chord. chords="top" (the default) keeps the top note only and counts the members as dropped.
     `orig` = index of the note in the window's full list (sorted by onset, pitch): a measured tremolo expands to 16ths (as tools/artic/bow_excerpts.py does by hand) and all its pieces carry one `orig`.
     Returns spec, audit (every note of the window, with the reason a note is dropped before the planner sees it)"""
     w = sorted(w, key=lambda n: (n["b0"], n["midi"])); oid = {id(n): i for i, n in enumerate(w)}; top = {}
@@ -59,7 +64,7 @@ def to_spec(w, rng, name, key_piece, title, piece, source, lead=0.8, tail=1.0, v
             if n["midi"] > keep[-1]["midi"]: dr_voice.append(keep.pop()); keep.append(n)
             else: dr_voice.append(n)
         else: keep.append(n)
-    t_first = keep[0]["t0"]; out = []
+    t_first = keep[0]["t0"]; out = []; dset = {id(c) for c in dr_chord}; rolled = []
     for n in keep:
         art = n["artic"] or "sustain"; vel = n["vel"] + (10 if art in ("accent", "marcato") else 0)
         base = dict(b0=round(n["b0"] - rng[0], 4), midi=n["midi"], vel=min(127, vel), artic=art, src=n["src"], slur=n["slur"], slur_pos=n["slur_pos"], marks=n["marks"], dyn=n.get("dyn"), measure=n.get("measure"), orig=oid[id(n)])
@@ -68,11 +73,26 @@ def to_spec(w, rng, name, key_piece, title, piece, source, lead=0.8, tail=1.0, v
             k = max(2, int(round((n["b1"] - n["b0"]) / 0.25))); q = t1 - t0
             for j in range(k): out.append(dict(base, t0=round(t0 + j * q / k, 4), t1=round(t0 + (j + 1) * q / k - 0.012, 4), artic="tremolo_measured", slur=900 + oid[id(n)], vel=max(base["vel"], 70)))
             continue
+        mem = []
+        if chords == "roll":
+            key = round(n["b0"], 3); seen = {n["midi"]}
+            for c in w:
+                if round(c["b0"], 3) == key and c["midi"] < n["midi"] and c["midi"] not in seen and id(c) in dset: seen.add(c["midi"]); mem.append(c)
+            mem = sorted(mem, key=lambda c: c["midi"])[-3:]                                   # at most a four-note chord
+        if mem:
+            g = min(ROLL_S, 0.25 * (t1 - t0) / len(mem)); sl = n["slur"] if n["slur"] is not None else 700000 + oid[id(n)]
+            for j, c in enumerate(mem):
+                d = dict(base, midi=c["midi"], orig=oid[id(c)], t0=round(t0 + j * g, 4), t1=round(t0 + (j + 1) * g, 4), artic=art if art != "sustain" else "legato", slur=sl, slur_pos=(n["slur_pos"] if j == 0 and n["slur"] is not None and n["slur_pos"] != "first" else "first" if j == 0 else "mid"), rolled=True)
+                if art == "pizzicato": d["mode"] = "pizz"; d["artic"] = "detache"; d["src_artic"] = "pizzicato"; d["slur"] = None; d["slur_pos"] = None
+                out.append(d); rolled.append(id(c))
+            t0 = t0 + len(mem) * g
+            base = dict(base, slur=sl, slur_pos=("last" if n["slur"] is None else "mid" if n["slur_pos"] == "first" else n["slur_pos"]))
         d = dict(base, t0=round(t0, 4), t1=round(t1, 4))
         if art == "pizzicato": d["mode"] = "pizz"; d["artic"] = "detache"; d["src_artic"] = "pizzicato"
         out.append(d)
     spec = dict(name=name, key=f"stress_{key_piece}_{{h}}_{{lab}}_v001", title=f"Stress {title} ({{h}}, {{sc}} cello)", piece=piece, source=source, notes=out, lead=lead, tail=tail, vibrato=vibrato)
-    audit = dict(notes_in=len(w), kept=len(keep), dropped_chord=len(dr_chord), dropped_voice=len(dr_voice), orig_chord=[oid[id(n)] for n in dr_chord], orig_voice=[oid[id(n)] for n in dr_voice], midi_by_orig={i: n["midi"] for i, n in enumerate(w)})
+    rs = set(rolled); dr_chord = [c for c in dr_chord if id(c) not in rs]
+    audit = dict(notes_in=len(w), kept=len(keep) + len(rolled), rolled_chord=len(rolled), dropped_chord=len(dr_chord), dropped_voice=len(dr_voice), orig_chord=[oid[id(n)] for n in dr_chord], orig_voice=[oid[id(n)] for n in dr_voice], midi_by_orig={i: n["midi"] for i, n in enumerate(w)})
     return spec, audit
 
 

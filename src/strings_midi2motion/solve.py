@@ -34,10 +34,10 @@ def parse_bars(s):
     a, _, b = str(s).partition("-"); return int(a), int(b or a)
 
 
-def spec_from_score(path, *, part="cello", track=None, bars=None, mvt=1, bpb=4.0, bpm=None, artic_map=None, vibrato=True, name=None, title=None):
+def spec_from_score(path, *, part="cello", track=None, bars=None, mvt=1, bpb=4.0, bpm=None, artic_map=None, vibrato=True, name=None, title=None, chords="top"):
     """a `.mxl` / `.xml` / `.musicxml` (part = a name fragment or id; mvt = movement for multi-movement files; bars = real bar numbers of that movement, 1-based, inclusive) or a `.mid`
     (track = index or name fragment; bars = (first, last) with `bpb` quarter notes a bar, the file's own tempo) -> the planner's spec. One voice: the top note of every onset, a second voice
-    that overlaps it is dropped, and what is dropped is counted in spec['audit'] (the solver plays one line)."""
+    that overlaps it is dropped, and what is dropped is counted in spec['audit'] (the solver plays one line). chords="roll" plays each chord as a broken chord (wlib.to_spec)."""
     import wlib as W
     path = pathlib.Path(path); name = name or path.stem; bars = parse_bars(bars); mapf = _maps(artic_map)
     if path.suffix.lower() in (".mxl", ".xml", ".musicxml"):
@@ -61,7 +61,7 @@ def spec_from_score(path, *, part="cello", track=None, bars=None, mvt=1, bpb=4.0
         f = float(first) / float(bpm)
         for n in sel: n["t0"] *= f; n["t1"] *= f
     label = title or f"{name}: {where}"
-    spec, audit = W.to_spec(sel, rng, name, name, label, label, where + ("; tempo set to %g bpm" % bpm if bpm else "; the file's own tempo"), vibrato=vibrato)
+    spec, audit = W.to_spec(sel, rng, name, name, label, label, where + ("; tempo set to %g bpm" % bpm if bpm else "; the file's own tempo"), vibrato=vibrato, chords=chords)
     spec["key"] = name; spec["title"] = label + " ({h}, {sc} cello)"; spec["audit"] = {k: v for k, v in audit.items() if not k.startswith(("orig_", "midi_by"))}
     spec["bars"] = [dict(label=name, t0=spec["notes"][0]["t0"], t1=spec["notes"][-1]["t1"])]
     return spec

@@ -33,8 +33,23 @@ LIFT_ON = 0.0010                           # the hair is off the string when the
 
 
 # ====================================================================== fingering
-def plan_fingering(notes, open_midi):
-    """notes with midi -> per note dict(string, b, f, m): Viterbi over (string, b, finger); open strings are f = 0 with any b (the hand prepares for the next note). A note no state can play is cut (None)."""
+T_SHIFT, W_SHIFT = 0.40, 6.0            # timed fingering (round 7): a change of hand frame (b) needs about T_SHIFT s between the two stops, a string crossing in the same frame T_CROSS; below that the
+T_CROSS, W_CROSS = 0.25, 1.5             # transition costs W * (1 - dt / T)^2 more (the stop before the change is the one the finger gate cuts). After OpenPiano's reach-in-time test (packages/fingering/src/reach.ts),
+                                         # here as a soft cost so a forced move still has a plan. Transitions into or out of an open string are free of it: the hand moves while the open string sounds.
+
+
+def time_cost(a, b, dt):
+    """the timed part of a transition between two stopped states (string, b, f, cost): 0 when there is time for the hand's move"""
+    if dt is None or a[2] == 0 or b[2] == 0: return 0.0
+    c = 0.0
+    if a[1] != b[1]: c += W_SHIFT * max(0.0, 1.0 - dt / (T_SHIFT + 0.05 * (abs(a[1] - b[1]) - 1))) ** 2
+    elif a[0] != b[0]: c += W_CROSS * max(0.0, 1.0 - dt / T_CROSS) ** 2
+    return c
+
+
+def plan_fingering(notes, open_midi, timed=False):
+    """notes with midi -> per note dict(string, b, f, m): Viterbi over (string, b, finger); open strings are f = 0 with any b (the hand prepares for the next note). A note no state can play is cut (None).
+    timed=True (round 7) adds time_cost: the time between two onsets decides how much a frame change or a string crossing costs."""
     states = []
     for n in notes:
         S_ = []
@@ -57,9 +72,9 @@ def plan_fingering(notes, open_midi):
     for pos, k in enumerate(chain):
         S_ = states[k]
         if pos == 0: cost.append([s[3] for s in S_]); back.append([-1] * len(S_)); continue
-        P = states[chain[pos - 1]]; pc = cost[-1]; row = []; bk = []
+        P = states[chain[pos - 1]]; pc = cost[-1]; row = []; bk = []; dt = (notes[k]["t0"] - notes[chain[pos - 1]]["t0"]) if timed else None
         for s in S_:
-            cands = [pc[j] + trans(P[j], s) for j in range(len(P))]; j = int(np.argmin(cands)); row.append(cands[j] + s[3]); bk.append(j)
+            cands = [pc[j] + trans(P[j], s) + time_cost(P[j], s, dt) for j in range(len(P))]; j = int(np.argmin(cands)); row.append(cands[j] + s[3]); bk.append(j)
         cost.append(row); back.append(bk)
     if chain:
         j = int(np.argmin(cost[-1]))

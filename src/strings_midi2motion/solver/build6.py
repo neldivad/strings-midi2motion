@@ -49,6 +49,8 @@ BOW_DPHI0 = 0.0                                      # the bow arm's swivel offs
 LDQ = np.array([-10.0, 0.0, -35.0])                    # the hovering finger's joint offset (deg: MCP, abduction, PIP) at full lift (LIFT = 20 mm)
 CONT = os.environ.get("B6_CONT", "1") != "0"        # continuous finger IK (lifted fingers seeded from their contact pose)
 GATE = os.environ.get("B6_GATE", "1") != "0"        # the finger-speed gate (R-417)
+TIMED = os.environ.get("B6_TIMED", "0") == "1"      # round 7, opt-in: fingering with a time term (play3.time_cost; after OpenPiano's reach-in-time test). Measured on the 14 stress windows: +1 note in one (shifts there are forced by the pitches), so off by default
+OPEN_HOLD = os.environ.get("B6_OPEN_HOLD", "1") != "0"   # round 7: an open string keeps the hand in the frame of the stop before it (it was moved to the open string's own frame), so the hand moves on toward the next stop while the open string sounds
 GATE_ITERS = 8; GATE_LAG_MM = 1.0                     # passes; a limited finger more than this late on its stop = the note is cut
 VOC_M = range(0, 6)                                  # semitones above an open string the frames b = (1, 2) reach (play3.VOC_B)
 
@@ -161,7 +163,7 @@ def _build(spec, scale, left_handed, fit_key="fit2", verbose=True, attempt=0):
     for k in pit:
         m0 = notes[k]["midi"]
         if not playable(m0, C.open_midi): notes[k]["midi0"] = m0; notes[k]["midi"] = standin_pitch(m0, C.open_midi); notes[k]["standin"] = True; cutlog[k] = dict(reason="out of position")
-    fp_ = plan_fingering([notes[k] for k in pit], C.open_midi); fing = [None] * len(notes)
+    fp_ = plan_fingering([notes[k] for k in pit], C.open_midi, timed=TIMED); fing = [None] * len(notes)
     for j, k in enumerate(pit):
         fing[k] = fp_[j]; fo = notes[k].get("fing")
         if fo is not None and fing[k] is not None:
@@ -286,8 +288,13 @@ def _build(spec, scale, left_handed, fit_key="fit2", verbose=True, attempt=0):
     for it_ in range(GATE_ITERS):
         del pulls[n_pulls0:]
         frames = []; fidx = {}
+        lhk = {k: (fing_p[k]["string"], fing_p[k]["b"]) for k in lh_i}
+        if OPEN_HOLD:
+            stp = [k for k in lh_i if fing_p[k]["f"] > 0]
+            for k in lh_i:
+                if fing_p[k]["f"] == 0 and stp: kb = [q for q in stp if q < k]; lhk[k] = lhk[kb[-1]] if kb else lhk[stp[0]]
         for k in lh_i:
-            key = (fing_p[k]["string"], fing_p[k]["b"])
+            key = lhk[k]
             if not frames or frames[-1] != key: frames.append(key)
             fidx[k] = len(frames) - 1
         u_t = np.zeros(N); tin = {k: notes_p[k]["t0"] for k in lh_i}; prev_end = 0.0; shift_wins = []; slides = {}
